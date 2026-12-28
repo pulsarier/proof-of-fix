@@ -1,0 +1,8 @@
+{
+  "confirmed": [1,2,3,4,5,6,7],
+  "ineffective": [8,9,10],
+  "passes_both": [11,12,13],
+  "inconclusive": [14,15,16],
+  "unstable": [17,18],
+  "regression": [19,20]
+}
