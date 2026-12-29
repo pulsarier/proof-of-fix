@@ -6,7 +6,7 @@ import json
 import sys
 
 root = Path(__file__).resolve().parent
-sys.path.insert(0, str(root.parents[1] / "scripts"))
+sys.path.insert(0, str(root / "v030"))
 from replay import classify, preflight
 
 
@@ -53,7 +53,7 @@ def score():
         require(original == local["original_verdict"], "Local result mismatch")
         require(hashes["base/probe.py"] == hashes["head/probe.py"] == evidence["probe"],
                 "Changed probe")
-        require(hashes["replay.py"] == hashlib.sha256((root.parents[1]/"scripts/replay.py").read_bytes()).hexdigest(),
+        require(hashes["replay.py"] == hashlib.sha256((root/"v030/replay.py").read_bytes()).hexdigest(),
                 "Wrong runner")
         require(observed(case,record["runs"]) == record["verdict"], "Control classification mismatch")
         negatives[record["verdict"]] += 1

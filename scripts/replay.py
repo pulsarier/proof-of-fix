@@ -21,7 +21,7 @@ def observe(folder, attempt):
         shutil.copytree(folder, target)
         try:
             result = subprocess.run([sys.executable, "-E", "-s", "-S", "-B", "probe.py", str(attempt)],
-                                    cwd=target, capture_output=True, timeout=10)
+                                    cwd=target, capture_output=True, timeout=60)
         except subprocess.TimeoutExpired:
             return {"error": "timeout"}
         if result.returncode:

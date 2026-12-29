@@ -8,6 +8,10 @@ Ask the agent to use proof-of-fix on an issue and a local PR branch, define the 
 
 **v0.2.0** introduced baseline diagnostics and a tool that a fresh reviewer can invoke directly. In the [twenty real PR evaluation](benchmark/github/README.md), a fresh agent reproduced all twenty verdicts across twelve repositories. Sixteen probes confirmed the specific observed repair.
 
+## Probe timeout in v0.3.1
+
+Each probe process now gets 60 seconds on every platform, up from 10. A timeout still blocks confirmation. Allow up to six probe runs per case plus setup and cleanup. Existing bundles retain their original runner. [Windows and Linux results](benchmark/timeouts/README.md)
+
 ## Specification review in v0.3.0
 
 [Twenty public PR results](benchmark/contracts/CASES.md) and [release gates](benchmark/contracts/README.md)

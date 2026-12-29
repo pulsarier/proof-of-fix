@@ -1,0 +1,1699 @@
+{
+  "machine": "Linux",
+  "cpu": "x86_64",
+  "python": "3.12.10",
+  "results": {
+    "r01": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "None",
+              "control": "True"
+            },
+            {
+              "actual": "None",
+              "control": "True"
+            },
+            {
+              "actual": "None",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'def'",
+              "control": "True"
+            },
+            {
+              "actual": "'def'",
+              "control": "True"
+            },
+            {
+              "actual": "'def'",
+              "control": "True"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "29c3a445d99f7e29086f6fdc4612e200cbbdc0ff",
+          "head": "5ce6c6021ff633ae84738185d88fbf3352611954"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "None",
+              "control": "True"
+            },
+            {
+              "actual": "None",
+              "control": "True"
+            },
+            {
+              "actual": "None",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'def'",
+              "control": "True"
+            },
+            {
+              "actual": "'def'",
+              "control": "True"
+            },
+            {
+              "actual": "'def'",
+              "control": "True"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r02": {
+      "windows": {
+        "verdict": "passes_both",
+        "original_verdict": "passes_both",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            },
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            },
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            }
+          ],
+          "head": [
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            },
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            },
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "44eafd66882589d4f4eb569d70c49724da3e9291",
+          "head": "fdcadd51b17c346349065ca59b7b80adc92a1c01"
+        }
+      },
+      "linux": {
+        "verdict": "passes_both",
+        "runs": {
+          "base": [
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            },
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            },
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            }
+          ],
+          "head": [
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            },
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            },
+            {
+              "actual": "ArgumentError",
+              "control": "ArgumentError"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "passes_both",
+        "contract_review": null
+      }
+    },
+    "r03": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "['1']",
+              "control": "'1'"
+            },
+            {
+              "actual": "['1']",
+              "control": "'1'"
+            },
+            {
+              "actual": "['1']",
+              "control": "'1'"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'1'",
+              "control": "'1'"
+            },
+            {
+              "actual": "'1'",
+              "control": "'1'"
+            },
+            {
+              "actual": "'1'",
+              "control": "'1'"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "f6cdc6b4a191b75027de342aa8b5d344fb31313e",
+          "head": "78b91b7d1217c06d31eb30de4a7efd72b778052f"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "['1']",
+              "control": "'1'"
+            },
+            {
+              "actual": "['1']",
+              "control": "'1'"
+            },
+            {
+              "actual": "['1']",
+              "control": "'1'"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'1'",
+              "control": "'1'"
+            },
+            {
+              "actual": "'1'",
+              "control": "'1'"
+            },
+            {
+              "actual": "'1'",
+              "control": "'1'"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r04": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "True",
+              "control": "False"
+            },
+            {
+              "actual": "True",
+              "control": "False"
+            },
+            {
+              "actual": "True",
+              "control": "False"
+            }
+          ],
+          "head": [
+            {
+              "actual": "False",
+              "control": "False"
+            },
+            {
+              "actual": "False",
+              "control": "False"
+            },
+            {
+              "actual": "False",
+              "control": "False"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "31b74e96903d7f873b30c8ff36d71a4c9252b107",
+          "head": "8acad00c9e7e12af404259d746a5fafbbeb064f8"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "True",
+              "control": "False"
+            },
+            {
+              "actual": "True",
+              "control": "False"
+            },
+            {
+              "actual": "True",
+              "control": "False"
+            }
+          ],
+          "head": [
+            {
+              "actual": "False",
+              "control": "False"
+            },
+            {
+              "actual": "False",
+              "control": "False"
+            },
+            {
+              "actual": "False",
+              "control": "False"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r05": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "True",
+              "control": "False"
+            },
+            {
+              "actual": "True",
+              "control": "False"
+            },
+            {
+              "actual": "True",
+              "control": "False"
+            }
+          ],
+          "head": [
+            {
+              "actual": "False",
+              "control": "False"
+            },
+            {
+              "actual": "False",
+              "control": "False"
+            },
+            {
+              "actual": "False",
+              "control": "False"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "80fa5d77fa854d2142f7b51e144fcb9899c60a3a",
+          "head": "42f02b090cad00055c046fbb6a4cc93779a62bd4"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "True",
+              "control": "False"
+            },
+            {
+              "actual": "True",
+              "control": "False"
+            },
+            {
+              "actual": "True",
+              "control": "False"
+            }
+          ],
+          "head": [
+            {
+              "actual": "False",
+              "control": "False"
+            },
+            {
+              "actual": "False",
+              "control": "False"
+            },
+            {
+              "actual": "False",
+              "control": "False"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r06": {
+      "windows": {
+        "verdict": "spec_changed",
+        "original_verdict": "ineffective",
+        "contract_review": {
+          "matched": true,
+          "evidence": {
+            "head": "1fc84f845b1c49ea6752e12dd82bac1d2a6f1404",
+            "issue": "https://github.com/networkx/networkx/issues/6666",
+            "probe_sha256": "eaade98addf54e9fec4a16caa08324922c8cd2653b972ab78bccc992e3a78952",
+            "policy": "reject_input",
+            "alternative": "ValueError",
+            "source": "https://github.com/networkx/networkx/blob/1fc84f845b1c49ea6752e12dd82bac1d2a6f1404/networkx/algorithms/approximation/steinertree.py#L228-L230",
+            "excerpt": "ValueError\n        If the specified `method` is not supported.\n        If there are fewer than 2 terminal nodes",
+            "rationale": "The merged API rejects this input. The issue requested a singleton tree. This checks exception type only."
+          }
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "[]",
+              "control": "[1, 2]"
+            },
+            {
+              "actual": "[]",
+              "control": "[1, 2]"
+            },
+            {
+              "actual": "[]",
+              "control": "[1, 2]"
+            }
+          ],
+          "head": [
+            {
+              "actual": "ValueError",
+              "control": "[1, 2]"
+            },
+            {
+              "actual": "ValueError",
+              "control": "[1, 2]"
+            },
+            {
+              "actual": "ValueError",
+              "control": "[1, 2]"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "2d5e1401cde6dd2da0cd4e79e321d614f07b0a79",
+          "head": "1fc84f845b1c49ea6752e12dd82bac1d2a6f1404"
+        }
+      },
+      "linux": {
+        "verdict": "spec_changed",
+        "runs": {
+          "base": [
+            {
+              "actual": "[]",
+              "control": "[1, 2]"
+            },
+            {
+              "actual": "[]",
+              "control": "[1, 2]"
+            },
+            {
+              "actual": "[]",
+              "control": "[1, 2]"
+            }
+          ],
+          "head": [
+            {
+              "actual": "ValueError",
+              "control": "[1, 2]"
+            },
+            {
+              "actual": "ValueError",
+              "control": "[1, 2]"
+            },
+            {
+              "actual": "ValueError",
+              "control": "[1, 2]"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "ineffective",
+        "contract_review": {
+          "matched": true,
+          "evidence": {
+            "head": "1fc84f845b1c49ea6752e12dd82bac1d2a6f1404",
+            "issue": "https://github.com/networkx/networkx/issues/6666",
+            "probe_sha256": "eaade98addf54e9fec4a16caa08324922c8cd2653b972ab78bccc992e3a78952",
+            "policy": "reject_input",
+            "alternative": "ValueError",
+            "source": "https://github.com/networkx/networkx/blob/1fc84f845b1c49ea6752e12dd82bac1d2a6f1404/networkx/algorithms/approximation/steinertree.py#L228-L230",
+            "excerpt": "ValueError\n        If the specified `method` is not supported.\n        If there are fewer than 2 terminal nodes",
+            "rationale": "The merged API rejects this input. The issue requested a singleton tree. This checks exception type only."
+          }
+        }
+      }
+    },
+    "r07": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "AttributeError",
+              "control": "True"
+            },
+            {
+              "actual": "AttributeError",
+              "control": "True"
+            },
+            {
+              "actual": "AttributeError",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "[0, 0]",
+              "control": "True"
+            },
+            {
+              "actual": "[0, 0]",
+              "control": "True"
+            },
+            {
+              "actual": "[0, 0]",
+              "control": "True"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "084e8148d82d40a5631f360e0d0e0b858a8c70fb",
+          "head": "cd05982bf012b910b5699107ee6ea039dc428e2a"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "AttributeError",
+              "control": "True"
+            },
+            {
+              "actual": "AttributeError",
+              "control": "True"
+            },
+            {
+              "actual": "AttributeError",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "[0, 0]",
+              "control": "True"
+            },
+            {
+              "actual": "[0, 0]",
+              "control": "True"
+            },
+            {
+              "actual": "[0, 0]",
+              "control": "True"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r08": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "2",
+              "control": "-1"
+            },
+            {
+              "actual": "2",
+              "control": "-1"
+            },
+            {
+              "actual": "2",
+              "control": "-1"
+            }
+          ],
+          "head": [
+            {
+              "actual": "-1",
+              "control": "-1"
+            },
+            {
+              "actual": "-1",
+              "control": "-1"
+            },
+            {
+              "actual": "-1",
+              "control": "-1"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "bef62d7dd6e87098c094888cbfe0664ae9505ac5",
+          "head": "509e5c2e9b85c0309675b7e3907d9a0749916018"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "2",
+              "control": "-1"
+            },
+            {
+              "actual": "2",
+              "control": "-1"
+            },
+            {
+              "actual": "2",
+              "control": "-1"
+            }
+          ],
+          "head": [
+            {
+              "actual": "-1",
+              "control": "-1"
+            },
+            {
+              "actual": "-1",
+              "control": "-1"
+            },
+            {
+              "actual": "-1",
+              "control": "-1"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r09": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "[[], [], []]",
+              "control": "[[]]"
+            },
+            {
+              "actual": "[[], [], []]",
+              "control": "[[]]"
+            },
+            {
+              "actual": "[[], [], []]",
+              "control": "[[]]"
+            }
+          ],
+          "head": [
+            {
+              "actual": "ValueError",
+              "control": "[[]]"
+            },
+            {
+              "actual": "ValueError",
+              "control": "[[]]"
+            },
+            {
+              "actual": "ValueError",
+              "control": "[[]]"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "cc7dcae50a17adb1f71077d52f0c0d68626af1d6",
+          "head": "513a2dfff90a5143160d1f42b3ffcddfa434c625"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "[[], [], []]",
+              "control": "[[]]"
+            },
+            {
+              "actual": "[[], [], []]",
+              "control": "[[]]"
+            },
+            {
+              "actual": "[[], [], []]",
+              "control": "[[]]"
+            }
+          ],
+          "head": [
+            {
+              "actual": "ValueError",
+              "control": "[[]]"
+            },
+            {
+              "actual": "ValueError",
+              "control": "[[]]"
+            },
+            {
+              "actual": "ValueError",
+              "control": "[[]]"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r10": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "3de2294ddce790c550e4439ec7a61b4a0c094bfd",
+          "head": "525ab57cee5bdbcfbbe166b62270a3867394d302"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r11": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "'a\\r\\nb'",
+              "control": "'a\\nb'"
+            },
+            {
+              "actual": "'a\\r\\nb'",
+              "control": "'a\\nb'"
+            },
+            {
+              "actual": "'a\\r\\nb'",
+              "control": "'a\\nb'"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'a\\nb'",
+              "control": "'a\\nb'"
+            },
+            {
+              "actual": "'a\\nb'",
+              "control": "'a\\nb'"
+            },
+            {
+              "actual": "'a\\nb'",
+              "control": "'a\\nb'"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf",
+          "head": "e96ae134b194b4bfb6b0341411abccd0124472df"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "'a\\r\\nb'",
+              "control": "'a\\nb'"
+            },
+            {
+              "actual": "'a\\r\\nb'",
+              "control": "'a\\nb'"
+            },
+            {
+              "actual": "'a\\r\\nb'",
+              "control": "'a\\nb'"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'a\\nb'",
+              "control": "'a\\nb'"
+            },
+            {
+              "actual": "'a\\nb'",
+              "control": "'a\\nb'"
+            },
+            {
+              "actual": "'a\\nb'",
+              "control": "'a\\nb'"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r12": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "'text'",
+              "control": "'text\\nline'"
+            },
+            {
+              "actual": "'text'",
+              "control": "'text\\nline'"
+            },
+            {
+              "actual": "'text'",
+              "control": "'text\\nline'"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'text\\n'",
+              "control": "'text\\nline'"
+            },
+            {
+              "actual": "'text\\n'",
+              "control": "'text\\nline'"
+            },
+            {
+              "actual": "'text\\n'",
+              "control": "'text\\nline'"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "9cb198944f8184df92217efc8b20d3fffa4b4fa0",
+          "head": "48293cde887c4f25a7bca022131b56495f370a88"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "'text'",
+              "control": "'text\\nline'"
+            },
+            {
+              "actual": "'text'",
+              "control": "'text\\nline'"
+            },
+            {
+              "actual": "'text'",
+              "control": "'text\\nline'"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'text\\n'",
+              "control": "'text\\nline'"
+            },
+            {
+              "actual": "'text\\n'",
+              "control": "'text\\nline'"
+            },
+            {
+              "actual": "'text\\n'",
+              "control": "'text\\nline'"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r13": {
+      "windows": {
+        "verdict": "inconclusive",
+        "original_verdict": "inconclusive",
+        "contract_review": null,
+        "preflight": {
+          "status": "blocked",
+          "reason": "base control mismatch",
+          "anticipated": "False",
+          "observed": "ValueError"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "ValueError",
+              "control": "ValueError"
+            },
+            {
+              "actual": "ValueError",
+              "control": "ValueError"
+            },
+            {
+              "actual": "ValueError",
+              "control": "ValueError"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "58ac15120fe254886c10d6253667733c83604cb4",
+          "head": "494b795031782c694297d2db78bd04fb8c82f590"
+        }
+      },
+      "linux": {
+        "verdict": "inconclusive",
+        "runs": {
+          "base": [
+            {
+              "actual": "ValueError",
+              "control": "ValueError"
+            },
+            {
+              "actual": "ValueError",
+              "control": "ValueError"
+            },
+            {
+              "actual": "ValueError",
+              "control": "ValueError"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "blocked",
+          "reason": "base control mismatch",
+          "anticipated": "False",
+          "observed": "ValueError"
+        },
+        "original_verdict": "inconclusive",
+        "contract_review": null
+      }
+    },
+    "r14": {
+      "windows": {
+        "verdict": "spec_changed",
+        "original_verdict": "ineffective",
+        "contract_review": {
+          "matched": true,
+          "evidence": {
+            "head": "17f6436745482791497fd7a9b79b0c48de94d377",
+            "issue": "https://github.com/pytest-dev/pytest/issues/15432",
+            "probe_sha256": "90b7bdf74b648b8455153866bd66fa4d7f08667b31f83204e9035f39cfe953a3",
+            "policy": "explicit_option",
+            "alternative": "'new:'",
+            "source": "https://github.com/pytest-dev/pytest/blob/17f6436745482791497fd7a9b79b0c48de94d377/src/_pytest/monkeypatch.py#L353-L355",
+            "excerpt": "``prepend``: ``\"keep\"`` gives ``value + prepend``, and ``\"skip\"``\n        gives just ``value``. If ``empty`` is not given, the ``\"keep\"``\n        behavior is used and a :class:`pytest.PytestWarning` is issued.",
+            "rationale": "The PR preserves the old default and offers empty=skip. The frozen call omits the new option. Only the retained default is exercised."
+          }
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            },
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            },
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            },
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            },
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "6ee1cb9c1dd5892ddf34f5e152128cf30015331e",
+          "head": "17f6436745482791497fd7a9b79b0c48de94d377"
+        }
+      },
+      "linux": {
+        "verdict": "spec_changed",
+        "runs": {
+          "base": [
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            },
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            },
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            }
+          ],
+          "head": [
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            },
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            },
+            {
+              "actual": "'new:'",
+              "control": "'new:old'"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "ineffective",
+        "contract_review": {
+          "matched": true,
+          "evidence": {
+            "head": "17f6436745482791497fd7a9b79b0c48de94d377",
+            "issue": "https://github.com/pytest-dev/pytest/issues/15432",
+            "probe_sha256": "90b7bdf74b648b8455153866bd66fa4d7f08667b31f83204e9035f39cfe953a3",
+            "policy": "explicit_option",
+            "alternative": "'new:'",
+            "source": "https://github.com/pytest-dev/pytest/blob/17f6436745482791497fd7a9b79b0c48de94d377/src/_pytest/monkeypatch.py#L353-L355",
+            "excerpt": "``prepend``: ``\"keep\"`` gives ``value + prepend``, and ``\"skip\"``\n        gives just ``value``. If ``empty`` is not given, the ``\"keep\"``\n        behavior is used and a :class:`pytest.PytestWarning` is issued.",
+            "rationale": "The PR preserves the old default and offers empty=skip. The frozen call omits the new option. Only the retained default is exercised."
+          }
+        }
+      }
+    },
+    "r15": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "TypeError",
+              "control": "True"
+            },
+            {
+              "actual": "TypeError",
+              "control": "True"
+            },
+            {
+              "actual": "TypeError",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "513e6015fcdf6d6791437f56306f8f781fe7af08",
+          "head": "7944e237804c504619bb22c7f7a3575a30294b43"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "TypeError",
+              "control": "True"
+            },
+            {
+              "actual": "TypeError",
+              "control": "True"
+            },
+            {
+              "actual": "TypeError",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r16": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "OverflowError",
+              "control": "True"
+            },
+            {
+              "actual": "OverflowError",
+              "control": "True"
+            },
+            {
+              "actual": "OverflowError",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "31c93e405dc606df16555c12e75f86052e58a2ec",
+          "head": "908aa45f4c34c2a7ee72194669900f20af082a72"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "OverflowError",
+              "control": "True"
+            },
+            {
+              "actual": "OverflowError",
+              "control": "True"
+            },
+            {
+              "actual": "OverflowError",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r17": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+          "head": "52220f66843d08217b89204b7f85183fdf7514d9"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r18": {
+      "windows": {
+        "verdict": "inconclusive",
+        "original_verdict": "inconclusive",
+        "contract_review": null,
+        "preflight": {
+          "status": "blocked",
+          "reason": "unrecognized base observation",
+          "anticipated": "None",
+          "observed": "TypeError"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "TypeError",
+              "control": "0"
+            },
+            {
+              "actual": "TypeError",
+              "control": "0"
+            },
+            {
+              "actual": "TypeError",
+              "control": "0"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "0b401c76b6e80a4eecf3c690085b2553f6e261ca",
+          "head": "ea1c36c1b1a8364e234b6ad49ea05e3261636f8a"
+        }
+      },
+      "linux": {
+        "verdict": "inconclusive",
+        "runs": {
+          "base": [
+            {
+              "actual": "TypeError",
+              "control": "0"
+            },
+            {
+              "actual": "TypeError",
+              "control": "0"
+            },
+            {
+              "actual": "TypeError",
+              "control": "0"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "blocked",
+          "reason": "unrecognized base observation",
+          "anticipated": "None",
+          "observed": "TypeError"
+        },
+        "original_verdict": "inconclusive",
+        "contract_review": null
+      }
+    },
+    "r19": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "Error",
+              "control": "SSLError"
+            },
+            {
+              "actual": "Error",
+              "control": "SSLError"
+            },
+            {
+              "actual": "Error",
+              "control": "SSLError"
+            }
+          ],
+          "head": [
+            {
+              "actual": "SSLError",
+              "control": "SSLError"
+            },
+            {
+              "actual": "SSLError",
+              "control": "SSLError"
+            },
+            {
+              "actual": "SSLError",
+              "control": "SSLError"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "7a802a49bb7880624b5fa0053dd7cc77b94966c2",
+          "head": "fca63699dce5434adad9cd4a7345ca5098fce8f5"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "Error",
+              "control": "SSLError"
+            },
+            {
+              "actual": "Error",
+              "control": "SSLError"
+            },
+            {
+              "actual": "Error",
+              "control": "SSLError"
+            }
+          ],
+          "head": [
+            {
+              "actual": "SSLError",
+              "control": "SSLError"
+            },
+            {
+              "actual": "SSLError",
+              "control": "SSLError"
+            },
+            {
+              "actual": "SSLError",
+              "control": "SSLError"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    },
+    "r20": {
+      "windows": {
+        "verdict": "confirmed",
+        "original_verdict": "confirmed",
+        "contract_review": null,
+        "preflight": {
+          "status": "ready"
+        },
+        "runs": {
+          "base": [
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ]
+        },
+        "python": "3.12.10",
+        "platform": "win32",
+        "revisions": {
+          "base": "5feb993421a48a508bc70c78e745337cc6415265",
+          "head": "4eae8a0d7b9dc5186bbf3665623ff008868bf763"
+        }
+      },
+      "linux": {
+        "verdict": "confirmed",
+        "runs": {
+          "base": [
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            },
+            {
+              "actual": "False",
+              "control": "True"
+            }
+          ],
+          "head": [
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            },
+            {
+              "actual": "True",
+              "control": "True"
+            }
+          ]
+        },
+        "preflight": {
+          "status": "ready"
+        },
+        "original_verdict": "confirmed",
+        "contract_review": null
+      }
+    }
+  },
+  "dispatch": {
+    "conclusion": "success",
+    "databaseId": 52513833280,
+    "event": "workflow_dispatch",
+    "headSha": "95c936252517212b816b6ee66cc2083a67535c4b",
+    "status": "completed"
+  },
+  "runner": "1b7b12569653757900152505992fbc527b2f6640d704524db010951304582169"
+}
