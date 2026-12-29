@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/Textualize/rich/issues/3014",
+  "revisions": {
+    "base": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf",
+    "head": "e96ae134b194b4bfb6b0341411abccd0124472df"
+  },
+  "symptom": "'a\\r\\nb'",
+  "expected": "'a\\nb'",
+  "control": "'a\\nb'"
+}

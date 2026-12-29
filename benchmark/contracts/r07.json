@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "AttributeError",
+          "control": "True"
+        },
+        {
+          "actual": "AttributeError",
+          "control": "True"
+        },
+        {
+          "actual": "AttributeError",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "[0, 0]",
+          "control": "True"
+        },
+        {
+          "actual": "[0, 0]",
+          "control": "True"
+        },
+        {
+          "actual": "[0, 0]",
+          "control": "True"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "084e8148d82d40a5631f360e0d0e0b858a8c70fb",
+      "head": "cd05982bf012b910b5699107ee6ea039dc428e2a"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "AttributeError",
+          "control": "True"
+        },
+        {
+          "actual": "AttributeError",
+          "control": "True"
+        },
+        {
+          "actual": "AttributeError",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "[0, 0]",
+          "control": "True"
+        },
+        {
+          "actual": "[0, 0]",
+          "control": "True"
+        },
+        {
+          "actual": "[0, 0]",
+          "control": "True"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "c1a6c7c10ff535f76bbbd09c1cdd0411db7fa891f27a35c5ccce7b96b4c0cc82",
+  "url": "https://github.com/networkx/networkx/pull/9122"
+}

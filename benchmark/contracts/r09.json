@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "[[], [], []]",
+          "control": "[[]]"
+        },
+        {
+          "actual": "[[], [], []]",
+          "control": "[[]]"
+        },
+        {
+          "actual": "[[], [], []]",
+          "control": "[[]]"
+        }
+      ],
+      "head": [
+        {
+          "actual": "ValueError",
+          "control": "[[]]"
+        },
+        {
+          "actual": "ValueError",
+          "control": "[[]]"
+        },
+        {
+          "actual": "ValueError",
+          "control": "[[]]"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "cc7dcae50a17adb1f71077d52f0c0d68626af1d6",
+      "head": "513a2dfff90a5143160d1f42b3ffcddfa434c625"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "[[], [], []]",
+          "control": "[[]]"
+        },
+        {
+          "actual": "[[], [], []]",
+          "control": "[[]]"
+        },
+        {
+          "actual": "[[], [], []]",
+          "control": "[[]]"
+        }
+      ],
+      "head": [
+        {
+          "actual": "ValueError",
+          "control": "[[]]"
+        },
+        {
+          "actual": "ValueError",
+          "control": "[[]]"
+        },
+        {
+          "actual": "ValueError",
+          "control": "[[]]"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "812dba24b8e7395c89508d28590b7c40f4355efba16d04948c1eae5bf56780a5",
+  "url": "https://github.com/sympy/sympy/pull/31733"
+}

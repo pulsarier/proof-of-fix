@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/Textualize/rich/issues/3577",
+  "revisions": {
+    "base": "9cb198944f8184df92217efc8b20d3fffa4b4fa0",
+    "head": "48293cde887c4f25a7bca022131b56495f370a88"
+  },
+  "symptom": "'text'",
+  "expected": "'text\\n'",
+  "control": "'text\\nline'"
+}

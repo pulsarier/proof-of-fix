@@ -1,0 +1,86 @@
+{
+  "windows": {
+    "verdict": "inconclusive",
+    "original_verdict": "inconclusive",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "error": "timeout"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "3de2294ddce790c550e4439ec7a61b4a0c094bfd",
+      "head": "525ab57cee5bdbcfbbe166b62270a3867394d302"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "dd3325a63be3f2b4a5c13f692b68d0c460789db0361e59f2b78eb2d91d1cd086",
+  "url": "https://github.com/sympy/sympy/pull/31800"
+}

@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/sympy/sympy/issues/31619",
+  "revisions": {
+    "base": "bef62d7dd6e87098c094888cbfe0664ae9505ac5",
+    "head": "509e5c2e9b85c0309675b7e3907d9a0749916018"
+  },
+  "symptom": "2",
+  "expected": "-1",
+  "control": "-1"
+}

@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/python/cpython/issues/116957",
+  "revisions": {
+    "base": "f6cdc6b4a191b75027de342aa8b5d344fb31313e",
+    "head": "78b91b7d1217c06d31eb30de4a7efd72b778052f"
+  },
+  "symptom": "['1']",
+  "expected": "'1'",
+  "control": "'1'"
+}

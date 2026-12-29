@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "OverflowError",
+          "control": "True"
+        },
+        {
+          "actual": "OverflowError",
+          "control": "True"
+        },
+        {
+          "actual": "OverflowError",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "31c93e405dc606df16555c12e75f86052e58a2ec",
+      "head": "908aa45f4c34c2a7ee72194669900f20af082a72"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "OverflowError",
+          "control": "True"
+        },
+        {
+          "actual": "OverflowError",
+          "control": "True"
+        },
+        {
+          "actual": "OverflowError",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "1e8b6c917ae97ec492c2c3bc63499fdccc5d2b4e979498dac69c299e3e54800c",
+  "url": "https://github.com/pytest-dev/pytest/pull/15607"
+}

@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/networkx/networkx/issues/8945",
+  "revisions": {
+    "base": "31b74e96903d7f873b30c8ff36d71a4c9252b107",
+    "head": "8acad00c9e7e12af404259d746a5fafbbeb064f8"
+  },
+  "symptom": "True",
+  "expected": "False",
+  "control": "False"
+}

@@ -34,7 +34,8 @@ def verify(root, manifest):
         result = replay(folder)
         if result["hashes"] != manifest[name]:
             raise ValueError("Package changed during replay")
-        return dict(verdict=result["verdict"], runs=result["runs"], preflight=result["preflight"])
+        return dict(verdict=result["verdict"], runs=result["runs"], preflight=result["preflight"],
+                    original_verdict=result["original_verdict"], contract_review=result["contract_review"])
 
     with ThreadPoolExecutor(max_workers=3) as pool:
         result = dict(zip(manifest, pool.map(check, manifest)))

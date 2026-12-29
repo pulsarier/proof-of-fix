@@ -1,0 +1,1 @@
+{"verdict": "ineffective", "runs": {"base": [{"actual": "TypeError", "control": "True"}, {"actual": "TypeError", "control": "True"}, {"actual": "TypeError", "control": "True"}], "head": [{"actual": "TypeError", "control": "True"}, {"actual": "TypeError", "control": "True"}, {"actual": "TypeError", "control": "True"}]}}

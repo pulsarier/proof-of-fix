@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "None",
+          "control": "True"
+        },
+        {
+          "actual": "None",
+          "control": "True"
+        },
+        {
+          "actual": "None",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "'def'",
+          "control": "True"
+        },
+        {
+          "actual": "'def'",
+          "control": "True"
+        },
+        {
+          "actual": "'def'",
+          "control": "True"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "29c3a445d99f7e29086f6fdc4612e200cbbdc0ff",
+      "head": "5ce6c6021ff633ae84738185d88fbf3352611954"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "None",
+          "control": "True"
+        },
+        {
+          "actual": "None",
+          "control": "True"
+        },
+        {
+          "actual": "None",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "'def'",
+          "control": "True"
+        },
+        {
+          "actual": "'def'",
+          "control": "True"
+        },
+        {
+          "actual": "'def'",
+          "control": "True"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "794461c94a506ec2fd51cd6e275cf5ed7d627acfbcf076c1b58f451090dbdfa9",
+  "url": "https://github.com/python/cpython/pull/110198"
+}

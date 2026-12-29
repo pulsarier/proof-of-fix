@@ -1,0 +1,25 @@
+name: Independent blind verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    timeout-minutes: 6
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare reviewed data
+        run: |
+          set -eu
+          sha256sum -c SHA256SUMS
+          unzip -q suite.zip -d blind
+          chmod -R a+rX blind
+          docker pull python:3.12.10-slim
+          echo "runner=$RUNNER_OS arch=$RUNNER_ARCH run=$GITHUB_RUN_ID rev=$GITHUB_SHA"
+      - name: Run blind replay
+        run: |
+          set -eu
+          docker run --rm --network none --read-only --security-opt no-new-privileges --cap-drop=ALL --user 10001:10001 --pids-limit 128 --memory 4g --tmpfs /tmp:rw,noexec,nosuid,size=1g -v "$PWD:/suite:ro" -w /suite python:3.12.10-slim python -I -B check.py

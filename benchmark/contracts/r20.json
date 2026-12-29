@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "5feb993421a48a508bc70c78e745337cc6415265",
+      "head": "4eae8a0d7b9dc5186bbf3665623ff008868bf763"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "9c5530d16ad7be0c95614c24635b9361028fcacfe0e5c69b12b771783cc17ff7",
+  "url": "https://github.com/urllib3/urllib3/pull/5347"
+}

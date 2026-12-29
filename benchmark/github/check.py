@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 here = Path(__file__).resolve().parent
-sys.path.insert(0, str(here.parents[1] / "scripts"))
+sys.path.insert(0, str(here / "v020"))
 from replay import classify, preflight
 
 
@@ -46,7 +46,7 @@ def score(root):
         for name in ("base/probe.py", "head/probe.py", "case.json", "baseline.json", "replay.py"):
             path = folder / name.split("/")[-1]
             if name == "replay.py":
-                path = root.parents[1] / "scripts" / name
+                path = root / "v020" / name
             if hashlib.sha256(path.read_bytes()).hexdigest() != first["hashes"][name]:
                 raise ValueError("Evidence changed " + key + " " + name)
         approved = dict(first["hashes"])

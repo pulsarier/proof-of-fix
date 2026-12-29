@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "True",
+          "control": "False"
+        },
+        {
+          "actual": "True",
+          "control": "False"
+        },
+        {
+          "actual": "True",
+          "control": "False"
+        }
+      ],
+      "head": [
+        {
+          "actual": "False",
+          "control": "False"
+        },
+        {
+          "actual": "False",
+          "control": "False"
+        },
+        {
+          "actual": "False",
+          "control": "False"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "80fa5d77fa854d2142f7b51e144fcb9899c60a3a",
+      "head": "42f02b090cad00055c046fbb6a4cc93779a62bd4"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "True",
+          "control": "False"
+        },
+        {
+          "actual": "True",
+          "control": "False"
+        },
+        {
+          "actual": "True",
+          "control": "False"
+        }
+      ],
+      "head": [
+        {
+          "actual": "False",
+          "control": "False"
+        },
+        {
+          "actual": "False",
+          "control": "False"
+        },
+        {
+          "actual": "False",
+          "control": "False"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "44ff32c127c2a5300fc6825bc2074a19ee477680d32bb587be9fd17f7899c2ba",
+  "url": "https://github.com/networkx/networkx/pull/9021"
+}

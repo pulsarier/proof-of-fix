@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/urllib3/urllib3/issues/5346",
+  "revisions": {
+    "base": "5feb993421a48a508bc70c78e745337cc6415265",
+    "head": "4eae8a0d7b9dc5186bbf3665623ff008868bf763"
+  },
+  "symptom": "False",
+  "expected": "True",
+  "control": "True"
+}

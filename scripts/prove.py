@@ -14,7 +14,7 @@ def git(repo, *args):
     return subprocess.check_output(["git", "-C", str(repo), *args], timeout=20)
 
 
-def build(repo, base, head, scenario, probe, output):
+def build(repo, base, head, scenario, probe, output, review=None):
     spec = json.loads(scenario.read_text(encoding="utf-8-sig"))
     files = spec.pop("files")
     if not isinstance(files, list) or not files or len(files) > 100:
@@ -48,6 +48,8 @@ def build(repo, base, head, scenario, probe, output):
                 with path.open("xb") as stream:
                     stream.write(git(repo, "cat-file", "blob", sha + ":" + name))
         shutil.copyfile(Path(__file__).with_name("replay.py"), folder / "replay.py")
+        if review is not None:
+            shutil.copyfile(review, folder / "contract.json")
         report = replay(folder)
         (folder / "report.json").write_text(json.dumps(report, indent=2), encoding="utf8")
         folder.rename(output)
@@ -58,6 +60,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     for key in ("repo", "base", "head", "scenario", "probe", "output"):
         parser.add_argument(key, type=str if key in ("base", "head") else Path)
+    parser.add_argument("--review", type=Path)
     args = parser.parse_args()
     try:
         report = build(**vars(args))

@@ -1,0 +1,73 @@
+{
+  "windows": {
+    "verdict": "inconclusive",
+    "original_verdict": "inconclusive",
+    "contract_review": null,
+    "preflight": {
+      "status": "blocked",
+      "reason": "base execution failed"
+    },
+    "runs": {
+      "base": [
+        {
+          "error": "timeout"
+        },
+        {
+          "actual": "2",
+          "control": "-1"
+        },
+        {
+          "actual": "2",
+          "control": "-1"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "bef62d7dd6e87098c094888cbfe0664ae9505ac5",
+      "head": "509e5c2e9b85c0309675b7e3907d9a0749916018"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "2",
+          "control": "-1"
+        },
+        {
+          "actual": "2",
+          "control": "-1"
+        },
+        {
+          "actual": "2",
+          "control": "-1"
+        }
+      ],
+      "head": [
+        {
+          "actual": "-1",
+          "control": "-1"
+        },
+        {
+          "actual": "-1",
+          "control": "-1"
+        },
+        {
+          "actual": "-1",
+          "control": "-1"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "1077dc1da31cf82176a506910425f0a23be6e6cf8bc2510bf0112441ecdf7978",
+  "url": "https://github.com/sympy/sympy/pull/31621"
+}

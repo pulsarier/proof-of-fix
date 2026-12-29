@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/urllib3/urllib3/issues/5211",
+  "revisions": {
+    "base": "7a802a49bb7880624b5fa0053dd7cc77b94966c2",
+    "head": "fca63699dce5434adad9cd4a7345ca5098fce8f5"
+  },
+  "symptom": "Error",
+  "expected": "SSLError",
+  "control": "SSLError"
+}

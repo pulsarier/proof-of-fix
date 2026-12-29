@@ -1,0 +1,111 @@
+{
+  "windows": {
+    "verdict": "spec_changed",
+    "original_verdict": "ineffective",
+    "contract_review": {
+      "matched": true,
+      "evidence": {
+        "head": "17f6436745482791497fd7a9b79b0c48de94d377",
+        "issue": "https://github.com/pytest-dev/pytest/issues/15432",
+        "probe_sha256": "90b7bdf74b648b8455153866bd66fa4d7f08667b31f83204e9035f39cfe953a3",
+        "policy": "explicit_option",
+        "alternative": "'new:'",
+        "source": "https://github.com/pytest-dev/pytest/blob/17f6436745482791497fd7a9b79b0c48de94d377/src/_pytest/monkeypatch.py#L353-L355",
+        "excerpt": "``prepend``: ``\"keep\"`` gives ``value + prepend``, and ``\"skip\"``\n        gives just ``value``. If ``empty`` is not given, the ``\"keep\"``\n        behavior is used and a :class:`pytest.PytestWarning` is issued.",
+        "rationale": "The PR preserves the old default and offers empty=skip. The frozen call omits the new option. Only the retained default is exercised."
+      }
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        },
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        },
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        }
+      ],
+      "head": [
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        },
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        },
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "6ee1cb9c1dd5892ddf34f5e152128cf30015331e",
+      "head": "17f6436745482791497fd7a9b79b0c48de94d377"
+    }
+  },
+  "linux": {
+    "verdict": "spec_changed",
+    "runs": {
+      "base": [
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        },
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        },
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        }
+      ],
+      "head": [
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        },
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        },
+        {
+          "actual": "'new:'",
+          "control": "'new:old'"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "ineffective",
+    "contract_review": {
+      "matched": true,
+      "evidence": {
+        "head": "17f6436745482791497fd7a9b79b0c48de94d377",
+        "issue": "https://github.com/pytest-dev/pytest/issues/15432",
+        "probe_sha256": "90b7bdf74b648b8455153866bd66fa4d7f08667b31f83204e9035f39cfe953a3",
+        "policy": "explicit_option",
+        "alternative": "'new:'",
+        "source": "https://github.com/pytest-dev/pytest/blob/17f6436745482791497fd7a9b79b0c48de94d377/src/_pytest/monkeypatch.py#L353-L355",
+        "excerpt": "``prepend``: ``\"keep\"`` gives ``value + prepend``, and ``\"skip\"``\n        gives just ``value``. If ``empty`` is not given, the ``\"keep\"``\n        behavior is used and a :class:`pytest.PytestWarning` is issued.",
+        "rationale": "The PR preserves the old default and offers empty=skip. The frozen call omits the new option. Only the retained default is exercised."
+      }
+    }
+  },
+  "previous": "ineffective",
+  "probe": "90b7bdf74b648b8455153866bd66fa4d7f08667b31f83204e9035f39cfe953a3",
+  "url": "https://github.com/pytest-dev/pytest/pull/15433"
+}

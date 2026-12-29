@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/psf/requests/issues/7432",
+  "revisions": {
+    "base": "0b401c76b6e80a4eecf3c690085b2553f6e261ca",
+    "head": "ea1c36c1b1a8364e234b6ad49ea05e3261636f8a"
+  },
+  "symptom": "None",
+  "expected": "0",
+  "control": "0"
+}

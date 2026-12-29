@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/networkx/networkx/issues/9121",
+  "revisions": {
+    "base": "084e8148d82d40a5631f360e0d0e0b858a8c70fb",
+    "head": "cd05982bf012b910b5699107ee6ea039dc428e2a"
+  },
+  "symptom": "AttributeError",
+  "expected": "[0, 0]",
+  "control": "True"
+}

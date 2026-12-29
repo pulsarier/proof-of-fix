@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "TypeError",
+          "control": "True"
+        },
+        {
+          "actual": "TypeError",
+          "control": "True"
+        },
+        {
+          "actual": "TypeError",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "513e6015fcdf6d6791437f56306f8f781fe7af08",
+      "head": "7944e237804c504619bb22c7f7a3575a30294b43"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "TypeError",
+          "control": "True"
+        },
+        {
+          "actual": "TypeError",
+          "control": "True"
+        },
+        {
+          "actual": "TypeError",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "10cc926a4323ba6da8eaf54825967499c7a013cad19cacfcc5aa4424c4b56384",
+  "url": "https://github.com/pytest-dev/pytest/pull/15486"
+}

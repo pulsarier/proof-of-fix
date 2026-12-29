@@ -1,0 +1,7 @@
+{
+  "code": "import networkx as nx\ng=nx.complete_graph(4)\ntry:\n    print(sorted(nx.approximation.steiner_tree(g,[1],method='mehlhorn').nodes))\nexcept ValueError as e:\n    print(type(e).__name__,str(e))\n",
+  "observations": {
+    "base": "[]\n",
+    "head": "ValueError The steiner tree problem with fewer than 2 terminal nodes is not well defined\n"
+  }
+}

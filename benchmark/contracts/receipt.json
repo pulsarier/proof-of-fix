@@ -1,0 +1,18 @@
+{
+  "system": "Linux",
+  "python": "3.12.10",
+  "cpu": "x86_64",
+  "dispatch": {
+    "conclusion": "success",
+    "databaseId": 52470891009,
+    "event": "workflow_dispatch",
+    "headSha": "de8311eed0c1e25a6e9d011acb960ff046d4f34e",
+    "status": "completed"
+  },
+  "probeSet": "d6456de6338442af376be613ae85c39137a2d878ee31ce8b8bb0c72ea1793c1e",
+  "inventory": "998be1934eefc02d00c7fa36066d27d526b52de3be5744649c8ad0ac3f466645",
+  "suite": "59508f7caf1f474abde3d71165a9541356edaeea000dcc2eccc65c4e11729315",
+  "runner": "911f4db8adb44f9e1d0e66b99197db4f4902c34f29ebdf52a5c56c09ed5332c6",
+  "tool": "98538fc0cdc54af574ffca6f5342825faceb6581c14988f9b27dab7665300ebf",
+  "invocations": 1
+}

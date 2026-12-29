@@ -1,0 +1,111 @@
+{
+  "windows": {
+    "verdict": "spec_changed",
+    "original_verdict": "ineffective",
+    "contract_review": {
+      "matched": true,
+      "evidence": {
+        "head": "1fc84f845b1c49ea6752e12dd82bac1d2a6f1404",
+        "issue": "https://github.com/networkx/networkx/issues/6666",
+        "probe_sha256": "eaade98addf54e9fec4a16caa08324922c8cd2653b972ab78bccc992e3a78952",
+        "policy": "reject_input",
+        "alternative": "ValueError",
+        "source": "https://github.com/networkx/networkx/blob/1fc84f845b1c49ea6752e12dd82bac1d2a6f1404/networkx/algorithms/approximation/steinertree.py#L228-L230",
+        "excerpt": "ValueError\n        If the specified `method` is not supported.\n        If there are fewer than 2 terminal nodes",
+        "rationale": "The merged API rejects this input. The issue requested a singleton tree. This checks exception type only."
+      }
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "[]",
+          "control": "[1, 2]"
+        },
+        {
+          "actual": "[]",
+          "control": "[1, 2]"
+        },
+        {
+          "actual": "[]",
+          "control": "[1, 2]"
+        }
+      ],
+      "head": [
+        {
+          "actual": "ValueError",
+          "control": "[1, 2]"
+        },
+        {
+          "actual": "ValueError",
+          "control": "[1, 2]"
+        },
+        {
+          "actual": "ValueError",
+          "control": "[1, 2]"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "2d5e1401cde6dd2da0cd4e79e321d614f07b0a79",
+      "head": "1fc84f845b1c49ea6752e12dd82bac1d2a6f1404"
+    }
+  },
+  "linux": {
+    "verdict": "spec_changed",
+    "runs": {
+      "base": [
+        {
+          "actual": "[]",
+          "control": "[1, 2]"
+        },
+        {
+          "actual": "[]",
+          "control": "[1, 2]"
+        },
+        {
+          "actual": "[]",
+          "control": "[1, 2]"
+        }
+      ],
+      "head": [
+        {
+          "actual": "ValueError",
+          "control": "[1, 2]"
+        },
+        {
+          "actual": "ValueError",
+          "control": "[1, 2]"
+        },
+        {
+          "actual": "ValueError",
+          "control": "[1, 2]"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "ineffective",
+    "contract_review": {
+      "matched": true,
+      "evidence": {
+        "head": "1fc84f845b1c49ea6752e12dd82bac1d2a6f1404",
+        "issue": "https://github.com/networkx/networkx/issues/6666",
+        "probe_sha256": "eaade98addf54e9fec4a16caa08324922c8cd2653b972ab78bccc992e3a78952",
+        "policy": "reject_input",
+        "alternative": "ValueError",
+        "source": "https://github.com/networkx/networkx/blob/1fc84f845b1c49ea6752e12dd82bac1d2a6f1404/networkx/algorithms/approximation/steinertree.py#L228-L230",
+        "excerpt": "ValueError\n        If the specified `method` is not supported.\n        If there are fewer than 2 terminal nodes",
+        "rationale": "The merged API rejects this input. The issue requested a singleton tree. This checks exception type only."
+      }
+    }
+  },
+  "previous": "ineffective",
+  "probe": "eaade98addf54e9fec4a16caa08324922c8cd2653b972ab78bccc992e3a78952",
+  "url": "https://github.com/networkx/networkx/pull/9136"
+}

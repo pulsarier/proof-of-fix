@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/pytest-dev/pytest/issues/15412",
+  "revisions": {
+    "base": "513e6015fcdf6d6791437f56306f8f781fe7af08",
+    "head": "7944e237804c504619bb22c7f7a3575a30294b43"
+  },
+  "symptom": "TypeError",
+  "expected": "True",
+  "control": "True"
+}

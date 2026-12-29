@@ -1,0 +1,17 @@
+{
+  "verdict": "inconclusive",
+  "runs": {
+    "base": [
+      {
+        "error": "timeout"
+      },
+      {
+        "error": "timeout"
+      },
+      {
+        "actual": "2",
+        "control": "-1"
+      }
+    ]
+  }
+}

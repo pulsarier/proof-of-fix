@@ -1,0 +1,65 @@
+{
+  "windows": {
+    "verdict": "inconclusive",
+    "original_verdict": "inconclusive",
+    "contract_review": null,
+    "preflight": {
+      "status": "blocked",
+      "reason": "unrecognized base observation",
+      "anticipated": "None",
+      "observed": "TypeError"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "TypeError",
+          "control": "0"
+        },
+        {
+          "actual": "TypeError",
+          "control": "0"
+        },
+        {
+          "actual": "TypeError",
+          "control": "0"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "0b401c76b6e80a4eecf3c690085b2553f6e261ca",
+      "head": "ea1c36c1b1a8364e234b6ad49ea05e3261636f8a"
+    }
+  },
+  "linux": {
+    "verdict": "inconclusive",
+    "runs": {
+      "base": [
+        {
+          "actual": "TypeError",
+          "control": "0"
+        },
+        {
+          "actual": "TypeError",
+          "control": "0"
+        },
+        {
+          "actual": "TypeError",
+          "control": "0"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "blocked",
+      "reason": "unrecognized base observation",
+      "anticipated": "None",
+      "observed": "TypeError"
+    },
+    "original_verdict": "inconclusive",
+    "contract_review": null
+  },
+  "previous": "inconclusive",
+  "probe": "807ae8c43e899c0343fff3e99bd64c0e67ad7c0ba5ddf90a9012183c760a3201",
+  "url": "https://github.com/psf/requests/pull/7433"
+}

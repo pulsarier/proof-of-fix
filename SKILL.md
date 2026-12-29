@@ -16,3 +16,6 @@ Run scripts/prove.py as documented for small Python reproductions. For other eco
 Report the verdict, revisions, scenario, observed differences, checks performed and coverage limits. Give the reviewer a replay command and note any external requirements. Never infer merge readiness from one passing scenario or publish evidence automatically.
 
 For independent replay use scripts/verify.py with the reviewed inventory described in README.md. Withhold original verdicts and have a fresh agent call the replay tool. Record actual executions, agreement and any abstentions. Never give a release credit for a tool invocation that failed.
+
+
+When the observed fix diverges from the issue request, preserve the first verdict and compare with the accepted contract. Follow README.md to supply --review only after checking the exact revision and a relevant source excerpt. Require independent rationale for the alternative. An exception or changed result alone is insufficient. For retained defaults run a separate check of the explicit option. Explain spec_changed as a non-confirmation and preserve the original expectation. Flag absent or conflicting authority. Never suppress regressions or tune expectations to turn a miss into a confirmation. Include contract.json in withheld-verdict replay inputs when present.

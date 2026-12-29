@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/python/cpython/issues/121018",
+  "revisions": {
+    "base": "44eafd66882589d4f4eb569d70c49724da3e9291",
+    "head": "fdcadd51b17c346349065ca59b7b80adc92a1c01"
+  },
+  "symptom": "SystemExit",
+  "expected": "ArgumentError",
+  "control": "ArgumentError"
+}

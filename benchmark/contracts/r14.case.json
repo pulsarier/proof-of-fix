@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/pytest-dev/pytest/issues/15432",
+  "revisions": {
+    "base": "6ee1cb9c1dd5892ddf34f5e152128cf30015331e",
+    "head": "17f6436745482791497fd7a9b79b0c48de94d377"
+  },
+  "symptom": "'new:'",
+  "expected": "'new'",
+  "control": "'new:old'"
+}

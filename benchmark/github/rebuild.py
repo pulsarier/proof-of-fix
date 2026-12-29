@@ -43,7 +43,7 @@ def materialize(case, source, target, extra):
                 dest.write_bytes(content)
     for filename in ("case.json", "replay.py"):
         original = (folder / filename if filename == "case.json"
-                    else here.parents[1] / "scripts" / filename)
+                    else here / "v020" / filename)
         content = original.read_bytes()
         if hashlib.sha256(content).hexdigest() != report["hashes"][filename]:
             raise ValueError("Runner or contract changed. Use the release ZIP.")

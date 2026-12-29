@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "'text'",
+          "control": "'text\\nline'"
+        },
+        {
+          "actual": "'text'",
+          "control": "'text\\nline'"
+        },
+        {
+          "actual": "'text'",
+          "control": "'text\\nline'"
+        }
+      ],
+      "head": [
+        {
+          "actual": "'text\\n'",
+          "control": "'text\\nline'"
+        },
+        {
+          "actual": "'text\\n'",
+          "control": "'text\\nline'"
+        },
+        {
+          "actual": "'text\\n'",
+          "control": "'text\\nline'"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "9cb198944f8184df92217efc8b20d3fffa4b4fa0",
+      "head": "48293cde887c4f25a7bca022131b56495f370a88"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "'text'",
+          "control": "'text\\nline'"
+        },
+        {
+          "actual": "'text'",
+          "control": "'text\\nline'"
+        },
+        {
+          "actual": "'text'",
+          "control": "'text\\nline'"
+        }
+      ],
+      "head": [
+        {
+          "actual": "'text\\n'",
+          "control": "'text\\nline'"
+        },
+        {
+          "actual": "'text\\n'",
+          "control": "'text\\nline'"
+        },
+        {
+          "actual": "'text\\n'",
+          "control": "'text\\nline'"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "bc2d2406066730f4289b76dcf51da854abfbb45c228d7cd0261fa40a96b0c091",
+  "url": "https://github.com/Textualize/rich/pull/4076"
+}

@@ -1,0 +1,65 @@
+{
+  "windows": {
+    "verdict": "inconclusive",
+    "original_verdict": "inconclusive",
+    "contract_review": null,
+    "preflight": {
+      "status": "blocked",
+      "reason": "base control mismatch",
+      "anticipated": "False",
+      "observed": "ValueError"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "ValueError",
+          "control": "ValueError"
+        },
+        {
+          "actual": "ValueError",
+          "control": "ValueError"
+        },
+        {
+          "actual": "ValueError",
+          "control": "ValueError"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "58ac15120fe254886c10d6253667733c83604cb4",
+      "head": "494b795031782c694297d2db78bd04fb8c82f590"
+    }
+  },
+  "linux": {
+    "verdict": "inconclusive",
+    "runs": {
+      "base": [
+        {
+          "actual": "ValueError",
+          "control": "ValueError"
+        },
+        {
+          "actual": "ValueError",
+          "control": "ValueError"
+        },
+        {
+          "actual": "ValueError",
+          "control": "ValueError"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "blocked",
+      "reason": "base control mismatch",
+      "anticipated": "False",
+      "observed": "ValueError"
+    },
+    "original_verdict": "inconclusive",
+    "contract_review": null
+  },
+  "previous": "inconclusive",
+  "probe": "0c2913126e18984a10929e35b53bc65c8e3f2938cd438c8a95a731c1fa25b364",
+  "url": "https://github.com/Textualize/rich/pull/4077"
+}

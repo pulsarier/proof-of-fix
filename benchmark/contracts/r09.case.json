@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/sympy/sympy/issues/31731",
+  "revisions": {
+    "base": "cc7dcae50a17adb1f71077d52f0c0d68626af1d6",
+    "head": "513a2dfff90a5143160d1f42b3ffcddfa434c625"
+  },
+  "symptom": "[[], [], []]",
+  "expected": "ValueError",
+  "control": "[[]]"
+}

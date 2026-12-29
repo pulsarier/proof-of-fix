@@ -40,3 +40,6 @@ To reconstruct one reviewed bundle, download the two source ZIPs at https://code
     python scripts/verify.py run blind inventory.json
 
 Create blind first. Use a new inventory filename and check the source against the published manifest before running. The rebuild script writes only the files selected by their recorded digests. Review source and probes in an isolated environment before execution. A different Python version or platform may affect results.
+
+
+For the v0.2.0 study the checker and rebuild command use the original archived [runner](v020/replay.py) so file digests match the frozen results. The current scripts are used in the [v0.3.0 rerun](../contracts/README.md).

@@ -81,6 +81,50 @@ def baseline(folder):
     return spec, runs, preflight(spec, runs)
 
 
+def review_contract(folder, spec, runs, original):
+    """Interpret a frozen result using an optional, independently reviewed decision."""
+    note = folder / "contract.json"
+    if original != "ineffective":
+        return original, None
+    if not note.exists():
+        return original, None
+    decision = json.loads(note.read_text(encoding="utf-8-sig"))
+    fields = {"issue", "head", "probe_sha256", "alternative", "policy", "source",
+              "excerpt", "rationale"}
+    if not isinstance(decision, dict) or set(decision) != fields or not all(
+            isinstance(v, str) and v.strip() for v in decision.values()):
+        raise ValueError("Incomplete contract review")
+    sha = spec["revisions"]["head"]
+    if (decision["issue"] != spec["issue"] or decision["head"] != sha
+            or decision["probe_sha256"] != hashlib.sha256((folder / "base/probe.py").read_bytes()).hexdigest()):
+        raise ValueError("Review does not match issue, revision or probe")
+    repo = spec["issue"].split("/issues/")[0]
+    if not repo.startswith("https://github.com/") or repo.count("/") != 4:
+        raise ValueError("Expected a GitHub issue URL")
+    prefix = repo + "/blob/" + sha + "/"
+    if not decision["source"].startswith(prefix):
+        raise ValueError("Evidence must cite the reviewed revision")
+    rel = decision["source"][len(prefix):].split("#")[0]
+    if rel.startswith("src/") and not (folder / "head/src").exists():
+        rel = rel[4:]
+    if not rel.endswith(".py") or not all(part.isidentifier() for part in rel[:-3].split("/")):
+        raise ValueError("Use a relative Python module path")
+    file = (folder / "head" / rel).resolve(strict=True)
+    if not file.is_relative_to((folder / "head").resolve()) or file.name == "probe.py":
+        raise ValueError("Evidence must reference upstream source")
+    if len(decision["excerpt"].strip()) < 20 or decision["excerpt"] not in file.read_text(encoding="utf8"):
+        raise ValueError("Verify the quoted contract against the head snapshot")
+    policy = decision["policy"]
+    if policy not in ("reject_input", "explicit_option", "revised_output"):
+        raise ValueError("Unknown policy")
+    alternative = decision["alternative"]
+    if alternative == spec["expected"] or (alternative == spec["symptom"] and policy != "explicit_option"):
+        raise ValueError("A retained default requires an explicit alternative")
+    if runs["head"][0]["actual"] != alternative:
+        return original, dict(matched=False, evidence=decision)
+    return "spec_changed", dict(matched=True, evidence=decision)
+
+
 def replay(folder):
     probes = [(folder / rev / "probe.py").read_bytes() for rev in ("base", "head")]
     if probes[0] != probes[1]:
@@ -92,7 +136,9 @@ def replay(folder):
         verdict = classify(spec, runs)
     else:
         verdict = "unstable" if check["reason"] == "base observations vary" else "inconclusive"
-    return dict(verdict=verdict, preflight=check, runs=runs, python=platform.python_version(),
+    raw = verdict
+    verdict, review = review_contract(folder, spec, runs, raw)
+    return dict(verdict=verdict, original_verdict=raw, contract_review=review, preflight=check, runs=runs, python=platform.python_version(),
                 platform=sys.platform, revisions=spec["revisions"], hashes=digest(folder))
 
 

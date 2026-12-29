@@ -1,0 +1,7 @@
+{
+  "code": "import os,pytest,warnings\nfor option in ({},{'empty':'skip'},{'empty':'keep'}):\n    with pytest.MonkeyPatch.context() as m, warnings.catch_warnings(record=True) as caught:\n        warnings.simplefilter('always')\n        m.setenv('PROBE_PREPEND','')\n        try:\n            m.setenv('PROBE_PREPEND','new',prepend=':',**option)\n            print(option,repr(os.environ['PROBE_PREPEND']),[type(x.message).__name__ for x in caught])\n        except TypeError as e:\n            print(option,type(e).__name__)\n",
+  "observations": {
+    "base": "{} 'new:' []\n{'empty': 'skip'} TypeError\n{'empty': 'keep'} TypeError\n",
+    "head": "{} 'new:' ['PytestWarning']\n{'empty': 'skip'} 'new' []\n{'empty': 'keep'} 'new:' []\n"
+  }
+}

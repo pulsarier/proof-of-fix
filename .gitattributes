@@ -1,2 +1,3 @@
 benchmark/github/** -text
 scripts/replay.py -text
+benchmark/contracts/** -text

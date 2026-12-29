@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "Error",
+          "control": "SSLError"
+        },
+        {
+          "actual": "Error",
+          "control": "SSLError"
+        },
+        {
+          "actual": "Error",
+          "control": "SSLError"
+        }
+      ],
+      "head": [
+        {
+          "actual": "SSLError",
+          "control": "SSLError"
+        },
+        {
+          "actual": "SSLError",
+          "control": "SSLError"
+        },
+        {
+          "actual": "SSLError",
+          "control": "SSLError"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "7a802a49bb7880624b5fa0053dd7cc77b94966c2",
+      "head": "fca63699dce5434adad9cd4a7345ca5098fce8f5"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "Error",
+          "control": "SSLError"
+        },
+        {
+          "actual": "Error",
+          "control": "SSLError"
+        },
+        {
+          "actual": "Error",
+          "control": "SSLError"
+        }
+      ],
+      "head": [
+        {
+          "actual": "SSLError",
+          "control": "SSLError"
+        },
+        {
+          "actual": "SSLError",
+          "control": "SSLError"
+        },
+        {
+          "actual": "SSLError",
+          "control": "SSLError"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "9bd5999452072d0d245df558f57392a9f3fc626f0932efaebcabd60581a324f7",
+  "url": "https://github.com/urllib3/urllib3/pull/5212"
+}

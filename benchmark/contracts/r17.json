@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+      "head": "52220f66843d08217b89204b7f85183fdf7514d9"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        },
+        {
+          "actual": "True",
+          "control": "True"
+        }
+      ],
+      "head": [
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        },
+        {
+          "actual": "False",
+          "control": "True"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "f899a1c61ec418bd91875f9ca09b54f3a56703214d916a3de58aad45a3d76df6",
+  "url": "https://github.com/psf/requests/pull/7427"
+}

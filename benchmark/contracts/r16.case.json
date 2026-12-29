@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/pytest-dev/pytest/issues/15605",
+  "revisions": {
+    "base": "31c93e405dc606df16555c12e75f86052e58a2ec",
+    "head": "908aa45f4c34c2a7ee72194669900f20af082a72"
+  },
+  "symptom": "OverflowError",
+  "expected": "True",
+  "control": "True"
+}

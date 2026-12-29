@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "confirmed",
+    "original_verdict": "confirmed",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "'a\\r\\nb'",
+          "control": "'a\\nb'"
+        },
+        {
+          "actual": "'a\\r\\nb'",
+          "control": "'a\\nb'"
+        },
+        {
+          "actual": "'a\\r\\nb'",
+          "control": "'a\\nb'"
+        }
+      ],
+      "head": [
+        {
+          "actual": "'a\\nb'",
+          "control": "'a\\nb'"
+        },
+        {
+          "actual": "'a\\nb'",
+          "control": "'a\\nb'"
+        },
+        {
+          "actual": "'a\\nb'",
+          "control": "'a\\nb'"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf",
+      "head": "e96ae134b194b4bfb6b0341411abccd0124472df"
+    }
+  },
+  "linux": {
+    "verdict": "confirmed",
+    "runs": {
+      "base": [
+        {
+          "actual": "'a\\r\\nb'",
+          "control": "'a\\nb'"
+        },
+        {
+          "actual": "'a\\r\\nb'",
+          "control": "'a\\nb'"
+        },
+        {
+          "actual": "'a\\r\\nb'",
+          "control": "'a\\nb'"
+        }
+      ],
+      "head": [
+        {
+          "actual": "'a\\nb'",
+          "control": "'a\\nb'"
+        },
+        {
+          "actual": "'a\\nb'",
+          "control": "'a\\nb'"
+        },
+        {
+          "actual": "'a\\nb'",
+          "control": "'a\\nb'"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "confirmed",
+    "contract_review": null
+  },
+  "previous": "confirmed",
+  "probe": "1be7216e39bac43472cc229429f9e4b2e613f516d178394abb5f68fea2b4e38f",
+  "url": "https://github.com/Textualize/rich/pull/3471"
+}

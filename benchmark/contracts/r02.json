@@ -1,0 +1,87 @@
+{
+  "windows": {
+    "verdict": "passes_both",
+    "original_verdict": "passes_both",
+    "contract_review": null,
+    "preflight": {
+      "status": "ready"
+    },
+    "runs": {
+      "base": [
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        },
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        },
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        }
+      ],
+      "head": [
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        },
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        },
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        }
+      ]
+    },
+    "python": "3.12.10",
+    "platform": "win32",
+    "revisions": {
+      "base": "44eafd66882589d4f4eb569d70c49724da3e9291",
+      "head": "fdcadd51b17c346349065ca59b7b80adc92a1c01"
+    }
+  },
+  "linux": {
+    "verdict": "passes_both",
+    "runs": {
+      "base": [
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        },
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        },
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        }
+      ],
+      "head": [
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        },
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        },
+        {
+          "actual": "ArgumentError",
+          "control": "ArgumentError"
+        }
+      ]
+    },
+    "preflight": {
+      "status": "ready"
+    },
+    "original_verdict": "passes_both",
+    "contract_review": null
+  },
+  "previous": "passes_both",
+  "probe": "a00269238a745a0ea59d6fd1c1cd8c041dbc5b584b109072ed52e60372b321ad",
+  "url": "https://github.com/python/cpython/pull/121056"
+}
