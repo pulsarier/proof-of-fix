@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/pallets/click/issues/1272",
+  "revisions": {
+    "base": "8929d392781c8113bc569f388c15c47b94f86581",
+    "head": "762c97eef7c1b3779678992f26a553a2a8c80793"
+  },
+  "symptom": "True",
+  "expected": "False",
+  "control": "True"
+}

@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/python-markdown/markdown/issues/1694",
+  "revisions": {
+    "base": "40eca048f57456d855a491e7f94ba215594f3f57",
+    "head": "a296d9d701f026000f8d5b9e5ce951193826fe64"
+  },
+  "symptom": "False",
+  "expected": "True",
+  "control": "True"
+}

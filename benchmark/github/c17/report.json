@@ -1,0 +1,63 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "(1, 2, 3)",
+        "control": "(1, 2, 3)"
+      },
+      {
+        "actual": "(1, 2, 3)",
+        "control": "(1, 2, 3)"
+      },
+      {
+        "actual": "(1, 2, 3)",
+        "control": "(1, 2, 3)"
+      }
+    ],
+    "head": [
+      {
+        "actual": "'IndexError'",
+        "control": "(1, 2, 3)"
+      },
+      {
+        "actual": "'IndexError'",
+        "control": "(1, 2, 3)"
+      },
+      {
+        "actual": "'IndexError'",
+        "control": "(1, 2, 3)"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "72734e6af3e0b30ce131e5e9147af342d7f9b462",
+    "head": "fd45be55eded1d448668639e31c2f22306addaa4"
+  },
+  "hashes": {
+    "base/probe.py": "3b509c207f1f0a68ae9c9e16f4a0cbf72c8528b41315c1b21e1ab33383e8d95e",
+    "base/semver/__about__.py": "4b1cee70293a7581a7c56ab82df7b3d6349c0c885796ac67fda758d1c1c1d9d2",
+    "base/semver/__init__.py": "451063ea4bae61a098e41f602f1c04d21ee6781c2ead811b7d0667bfbb7590a3",
+    "base/semver/__main__.py": "9ac50bab82dbd0057c2b8aee9619b4173cc93bca0c0afe761a37131b6b7c8b0b",
+    "base/semver/_deprecated.py": "38e5fe01e698f90a892b6810184f2974913187fd774cffbd012640920a829ade",
+    "base/semver/_types.py": "f807dacd98279a631eed6b614b1fccfb0d410a7ab674f166cac8e6b533a6d687",
+    "base/semver/cli.py": "1f0be99ea70df791b7388354e1c2e0a2e4470ad5a146cb8a8217e13d6b4639ec",
+    "base/semver/version.py": "63d200a8dd836662b7640a74fbc71a027dddf68001f5cca8354a43c824b357a7",
+    "baseline.json": "8046f0939f498a64f1880cbf565044d9aa8d7a06c626463ce3ebf0d923d0178b",
+    "case.json": "409ab31eabab02ac87c291c3fe3662640e7847129c5856137ff916c59f1c6ef9",
+    "head/probe.py": "3b509c207f1f0a68ae9c9e16f4a0cbf72c8528b41315c1b21e1ab33383e8d95e",
+    "head/semver/__about__.py": "4b1cee70293a7581a7c56ab82df7b3d6349c0c885796ac67fda758d1c1c1d9d2",
+    "head/semver/__init__.py": "451063ea4bae61a098e41f602f1c04d21ee6781c2ead811b7d0667bfbb7590a3",
+    "head/semver/__main__.py": "9ac50bab82dbd0057c2b8aee9619b4173cc93bca0c0afe761a37131b6b7c8b0b",
+    "head/semver/_deprecated.py": "38e5fe01e698f90a892b6810184f2974913187fd774cffbd012640920a829ade",
+    "head/semver/_types.py": "f807dacd98279a631eed6b614b1fccfb0d410a7ab674f166cac8e6b533a6d687",
+    "head/semver/cli.py": "1f0be99ea70df791b7388354e1c2e0a2e4470ad5a146cb8a8217e13d6b4639ec",
+    "head/semver/version.py": "fd909d54863d07b937d07e8ebe8c44b57f43f1a41e36a114c03e57aa94017c04",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

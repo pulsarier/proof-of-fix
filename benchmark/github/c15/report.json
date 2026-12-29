@@ -1,0 +1,115 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "2258b48e551d0df7b149ea9c33969bea7c7a0a2b",
+    "head": "053831f52e3e36248ed8d46646ca5cf6d9fd87b9"
+  },
+  "hashes": {
+    "base/markdown/__init__.py": "75fcf0c1da46f4bf102c43c1a4b14f207c7f04dd39e9a657a7dc5989f4f16085",
+    "base/markdown/__main__.py": "626bbf446d0a99f960da4bf7ab74684e5c0e75fb44512e5ccd7927b5ac6eee10",
+    "base/markdown/__meta__.py": "0ccb6035cf85843f7ac9c8515af57d575b03d6b9a8a220a5dfc8097458bb62c4",
+    "base/markdown/blockparser.py": "8f80902265698aaee0f69cfcc02c6fcd3eb55ff4f68920235eea47264f0fdde0",
+    "base/markdown/blockprocessors.py": "52deb65b5246c8b31827f044e19a8735ce49ddd61f25d021321baab26dba59ec",
+    "base/markdown/core.py": "b8fdb3a9eb5b6f139a50874f29f6e9b5ec4a6dcfba07da273c485800a4737d0d",
+    "base/markdown/extensions/__init__.py": "f73d6486c74a095ae6ac9ff619fc6d3c07630f717231ee6f842ef098ce0ef66d",
+    "base/markdown/extensions/abbr.py": "318eea207915b1d9116626a3bebda7f7fb937f09649e66876bfc2a1c6165a55b",
+    "base/markdown/extensions/admonition.py": "57b46c4c80da1155bf92d3d237bd9265e6a04a086467dd9c6188ccbbf4305375",
+    "base/markdown/extensions/attr_list.py": "7cb2c62e54607b7aaed78a754d15f83355ff30f454105a5616fba57cf9c7fd4c",
+    "base/markdown/extensions/codehilite.py": "830d448df5c2d324eb5c36601161a44e4aed8cc06d0c65a62c73e3dd72f3c400",
+    "base/markdown/extensions/def_list.py": "3b8fd17e48fe615c254bdb8c96d7f00a526fd91f8c1700a36fa9a0c47dfae7b6",
+    "base/markdown/extensions/extra.py": "d6f95e4f6f3892e79de07401b45f372234ae989568d2ade783a3234e454d7cd4",
+    "base/markdown/extensions/fenced_code.py": "fe3cc05d34c26176240b2b7b3bb39e6b179d3aeb65f9b2ea6515951aeb10e8af",
+    "base/markdown/extensions/footnotes.py": "10c22cd29b8ee6577cac82fab17e593339562c1c4cf35f45670fd46dc5058706",
+    "base/markdown/extensions/legacy_attrs.py": "8d8cc8110cc8941bdcfd2e3867057056900f09c76132826e0465c717672bc85a",
+    "base/markdown/extensions/legacy_em.py": "e31f50c7e5f147991222269d460ff7a426bd17cc2bf2dc562a2a9b31ad0b273c",
+    "base/markdown/extensions/md_in_html.py": "e28812f4970e133f24b49be828c14e53bb62e289fdc281d2c31e7daed5a579ec",
+    "base/markdown/extensions/meta.py": "1ab6775ad1c89d925fa978f892f94e9149b3de1aa4c1eb2ae04fb802ae1432a4",
+    "base/markdown/extensions/nl2br.py": "e037f552e42810f1e35ade4412145899b836069cdceb91e7e04da7f3e30a7a52",
+    "base/markdown/extensions/sane_lists.py": "76d51863c957b4a9656d08c964e0d63108bb3712505dd9e9c1489f5b0a804294",
+    "base/markdown/extensions/smarty.py": "efdabc667936dc8dd8069347bf3b28eba0bd3e952704b6cf1bfefe1d03445138",
+    "base/markdown/extensions/tables.py": "fb23019f3a0f5afc038d435efb50fa4c6bfb36c5119bdc6b04b52d0d2a43beeb",
+    "base/markdown/extensions/toc.py": "22a57aa226abbfe51c58d857f444c0caa9adcd705f400363afdec0ccbe2ecdc7",
+    "base/markdown/extensions/wikilinks.py": "cfdd5dbbe292e767b6da9101c5c0572e3d79eed7cadde9791b5ba95556db3a48",
+    "base/markdown/htmlparser.py": "3aad75eb507fce4740b7cce08667aa96a83fa34228ab0036e9e9391438e0be52",
+    "base/markdown/inlinepatterns.py": "4675047d0ed8a8669097516ba074dc68efc96201bf3949e0f0df21a489f42baf",
+    "base/markdown/postprocessors.py": "bd30e317d0b1e125e562d51298780d77a4c822778ed4d5d98d3fc339b725780d",
+    "base/markdown/preprocessors.py": "a6ae4d9c72a4392550788a3e6a30be62de3892fc8c57dec3d381413905dcb493",
+    "base/markdown/serializers.py": "27a0e17a09e094e57b11c777158b312b81962fe2d9c9fe1a88cd42b9281a7a84",
+    "base/markdown/test_tools.py": "32d37871fdd93c3b5bf37c172d3a25fb7ab7688191224276cd6afa7ddf918151",
+    "base/markdown/treeprocessors.py": "ae9bf68127228c898d9b0822f4e462eb47d19583afd0e949073252ac854df051",
+    "base/markdown/util.py": "908fb0650fbaf1d35fb017a4f732bfffbbce98e6728dc076cb85da332a008b23",
+    "base/probe.py": "e719cbd67d54b60be39333ce29ad877a1f6aa7003afbbcde522407bbb00a40f8",
+    "baseline.json": "a86bb20d163c231b3a09f8ac29d559c65c33d65a19f3c551932e4993ebded35d",
+    "case.json": "28f237d39c1582a5857532d47da142aefa455715f9344fb09c5a665b96c0747a",
+    "head/markdown/__init__.py": "75fcf0c1da46f4bf102c43c1a4b14f207c7f04dd39e9a657a7dc5989f4f16085",
+    "head/markdown/__main__.py": "626bbf446d0a99f960da4bf7ab74684e5c0e75fb44512e5ccd7927b5ac6eee10",
+    "head/markdown/__meta__.py": "0ccb6035cf85843f7ac9c8515af57d575b03d6b9a8a220a5dfc8097458bb62c4",
+    "head/markdown/blockparser.py": "8f80902265698aaee0f69cfcc02c6fcd3eb55ff4f68920235eea47264f0fdde0",
+    "head/markdown/blockprocessors.py": "52deb65b5246c8b31827f044e19a8735ce49ddd61f25d021321baab26dba59ec",
+    "head/markdown/core.py": "b8fdb3a9eb5b6f139a50874f29f6e9b5ec4a6dcfba07da273c485800a4737d0d",
+    "head/markdown/extensions/__init__.py": "f73d6486c74a095ae6ac9ff619fc6d3c07630f717231ee6f842ef098ce0ef66d",
+    "head/markdown/extensions/abbr.py": "318eea207915b1d9116626a3bebda7f7fb937f09649e66876bfc2a1c6165a55b",
+    "head/markdown/extensions/admonition.py": "57b46c4c80da1155bf92d3d237bd9265e6a04a086467dd9c6188ccbbf4305375",
+    "head/markdown/extensions/attr_list.py": "7cb2c62e54607b7aaed78a754d15f83355ff30f454105a5616fba57cf9c7fd4c",
+    "head/markdown/extensions/codehilite.py": "830d448df5c2d324eb5c36601161a44e4aed8cc06d0c65a62c73e3dd72f3c400",
+    "head/markdown/extensions/def_list.py": "3b8fd17e48fe615c254bdb8c96d7f00a526fd91f8c1700a36fa9a0c47dfae7b6",
+    "head/markdown/extensions/extra.py": "d6f95e4f6f3892e79de07401b45f372234ae989568d2ade783a3234e454d7cd4",
+    "head/markdown/extensions/fenced_code.py": "fe3cc05d34c26176240b2b7b3bb39e6b179d3aeb65f9b2ea6515951aeb10e8af",
+    "head/markdown/extensions/footnotes.py": "10c22cd29b8ee6577cac82fab17e593339562c1c4cf35f45670fd46dc5058706",
+    "head/markdown/extensions/legacy_attrs.py": "8d8cc8110cc8941bdcfd2e3867057056900f09c76132826e0465c717672bc85a",
+    "head/markdown/extensions/legacy_em.py": "e31f50c7e5f147991222269d460ff7a426bd17cc2bf2dc562a2a9b31ad0b273c",
+    "head/markdown/extensions/md_in_html.py": "e28812f4970e133f24b49be828c14e53bb62e289fdc281d2c31e7daed5a579ec",
+    "head/markdown/extensions/meta.py": "1ab6775ad1c89d925fa978f892f94e9149b3de1aa4c1eb2ae04fb802ae1432a4",
+    "head/markdown/extensions/nl2br.py": "e037f552e42810f1e35ade4412145899b836069cdceb91e7e04da7f3e30a7a52",
+    "head/markdown/extensions/sane_lists.py": "76d51863c957b4a9656d08c964e0d63108bb3712505dd9e9c1489f5b0a804294",
+    "head/markdown/extensions/smarty.py": "efdabc667936dc8dd8069347bf3b28eba0bd3e952704b6cf1bfefe1d03445138",
+    "head/markdown/extensions/tables.py": "fb23019f3a0f5afc038d435efb50fa4c6bfb36c5119bdc6b04b52d0d2a43beeb",
+    "head/markdown/extensions/toc.py": "22a57aa226abbfe51c58d857f444c0caa9adcd705f400363afdec0ccbe2ecdc7",
+    "head/markdown/extensions/wikilinks.py": "cfdd5dbbe292e767b6da9101c5c0572e3d79eed7cadde9791b5ba95556db3a48",
+    "head/markdown/htmlparser.py": "3aad75eb507fce4740b7cce08667aa96a83fa34228ab0036e9e9391438e0be52",
+    "head/markdown/inlinepatterns.py": "5d149a18f5860ae569d71115be0fe44c5eeafaa45d39a74c7966bf2c6ee943b1",
+    "head/markdown/postprocessors.py": "bd30e317d0b1e125e562d51298780d77a4c822778ed4d5d98d3fc339b725780d",
+    "head/markdown/preprocessors.py": "a6ae4d9c72a4392550788a3e6a30be62de3892fc8c57dec3d381413905dcb493",
+    "head/markdown/serializers.py": "27a0e17a09e094e57b11c777158b312b81962fe2d9c9fe1a88cd42b9281a7a84",
+    "head/markdown/test_tools.py": "32d37871fdd93c3b5bf37c172d3a25fb7ab7688191224276cd6afa7ddf918151",
+    "head/markdown/treeprocessors.py": "ae9bf68127228c898d9b0822f4e462eb47d19583afd0e949073252ac854df051",
+    "head/markdown/util.py": "908fb0650fbaf1d35fb017a4f732bfffbbce98e6728dc076cb85da332a008b23",
+    "head/probe.py": "e719cbd67d54b60be39333ce29ad877a1f6aa7003afbbcde522407bbb00a40f8",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

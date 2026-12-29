@@ -1,0 +1,25 @@
+{
+  "verdict": "inconclusive",
+  "runs": {
+    "base": [
+      {
+        "actual": "AttributeError",
+        "control": "AttributeError"
+      },
+      {
+        "actual": "AttributeError",
+        "control": "AttributeError"
+      },
+      {
+        "actual": "AttributeError",
+        "control": "AttributeError"
+      }
+    ]
+  },
+  "preflight": {
+    "status": "blocked",
+    "reason": "base control mismatch",
+    "anticipated": "1",
+    "observed": "AttributeError"
+  }
+}

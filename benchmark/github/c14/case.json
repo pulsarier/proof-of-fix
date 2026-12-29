@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/python-hyper/h11/issues/92",
+  "revisions": {
+    "base": "0d92213c370cbc97964ad87de48c2262468f6d13",
+    "head": "b53ff2a4f5e02f2e49ecebcee91d9d91386095a2"
+  },
+  "symptom": "'LocalProtocolError'",
+  "expected": "True",
+  "control": "True"
+}

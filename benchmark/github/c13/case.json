@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/python-humanize/humanize/issues/205",
+  "revisions": {
+    "base": "976484a655df046aa6849f440a4f0cd44fc4918c",
+    "head": "4a7537012fe28aa70270000d1bdcfd08c820e188"
+  },
+  "symptom": "False",
+  "expected": "True",
+  "control": "True"
+}

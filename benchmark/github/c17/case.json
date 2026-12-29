@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/python-semver/python-semver/issues/529",
+  "revisions": {
+    "base": "72734e6af3e0b30ce131e5e9147af342d7f9b462",
+    "head": "fd45be55eded1d448668639e31c2f22306addaa4"
+  },
+  "symptom": "(1, 2, 3)",
+  "expected": "'IndexError'",
+  "control": "(1, 2, 3)"
+}

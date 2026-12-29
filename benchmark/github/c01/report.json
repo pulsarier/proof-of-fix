@@ -1,0 +1,111 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "4c2c0ad07756b8c09887facb91c9d5c50d7449e6",
+    "head": "e0dc415bbc816d46b894bbc4677c083659cde19c"
+  },
+  "hashes": {
+    "base/parso/__init__.py": "ceeee48b01fa54c90c2cc0d33a055ecf08f8b814bce0cd63dd43ba6bccf6f5d2",
+    "base/parso/_compatibility.py": "8c125b276ee8d309dd8f3fc297b0afef44cdece22499eef59ca00ca995ccae0e",
+    "base/parso/cache.py": "0a0632a6f374b9be2047efd55fd1513146637154fcb796b35f31fbe6bc9fc2e7",
+    "base/parso/file_io.py": "3e5a71e90c045b5253ad85d4c3bdcbea670170c946454e6be01c1a072b81c5c1",
+    "base/parso/grammar.py": "bae8c3e83e98ed1d588de8240f8d7c64234a02a390679f835034e4c9bc576ac1",
+    "base/parso/normalizer.py": "f9c80c198e4d78d47be9c759b7852c9314e283ccf44b2d7bcadd2e257a7b9599",
+    "base/parso/parser.py": "7fc95aab350758d853d1785d8658ae466e23eb5672bf9d7efecba893754435fb",
+    "base/parso/pgen2/__init__.py": "9057d166c49178ce3d57460827f706d3f4cc4dec36b7820c6c6f7928ed8123c1",
+    "base/parso/pgen2/generator.py": "3b881dfb55b10c9878d98145548130341efe3a95769c6b08ad776348831b229f",
+    "base/parso/pgen2/grammar_parser.py": "0e6feffbf9354e01f89226f07684d34c52bbdfea8b53ae560f6046a8e32bdbce",
+    "base/parso/python/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base/parso/python/diff.py": "1e9018aa0951e702c50e9e3d153e50667b38958973d11dc651d5043553905774",
+    "base/parso/python/errors.py": "6710d65c60401e1f2b898de2b60da952f1686ab17fd2c22072b9063de01e6432",
+    "base/parso/python/grammar27.txt": "6d232b9f3f0f23ebfb9102e2b5dff2f4b2e49fc8fe37800ebfaf7078e5cd944f",
+    "base/parso/python/grammar310.txt": "bafda77f338e624a5cfbd1238de0bc749b76fda25e4b3d186bc87bfb89505db3",
+    "base/parso/python/grammar33.txt": "6c09e655520004dfc8bd4e25d62c862c57e7737e0930546da11152baec6730de",
+    "base/parso/python/grammar34.txt": "6b2315dc591b96e724e8be6cc778aba58a42a341ccce29859a4f9e32cc63deb3",
+    "base/parso/python/grammar35.txt": "fd444bebe02730c97625a6ddfd8e7dc8915ddea7f8ef9df70f25c6c7ba27bb81",
+    "base/parso/python/grammar36.txt": "f7a98839b1efe9095a8cdde6ad413e5bcc44da792aaf580a8d68dd39f5b1ba60",
+    "base/parso/python/grammar37.txt": "593d51111df2a7984c5d14ec09b1fb4e1c5fa86889ca077d5efe8caf989e2ebc",
+    "base/parso/python/grammar38.txt": "a06ac99c842521c63a8cea104b5c09c34f67250c3606da8204d9386f72ce9832",
+    "base/parso/python/grammar39.txt": "bafda77f338e624a5cfbd1238de0bc749b76fda25e4b3d186bc87bfb89505db3",
+    "base/parso/python/issue_list.txt": "4c21eac310f570a4458a42b2a764f993fe1cd3163cc8aea1cf1049b3a75e4287",
+    "base/parso/python/parser.py": "078faf1bbbae2d458a1a5a35382a356971b73d11336384135555a2978ead259f",
+    "base/parso/python/pep8.py": "8a068c59801fb5acdea3195c355ac46030a87c8f289a7f122973ec6c9b04ce11",
+    "base/parso/python/prefix.py": "28d2303a117a8cfe84e10484a55ddd76b8fdd709bd6bb3fc39841bf6a7bfce97",
+    "base/parso/python/token.py": "a6b4591ebe2f54c2b7e49516542f4cf64c9eaaa1162c3c8e2a38302d0378873a",
+    "base/parso/python/tokenize.py": "490e5de9fdd1f794e007ef2cd175050f818f67637f3239046f611187a690bcf5",
+    "base/parso/python/tree.py": "a5c628d1ff00d23b7a9166861483e0ba7f0c169b53a697fe4b111c749b3401a2",
+    "base/parso/tree.py": "884863c430447e0defc1a460968bc49feb8ed2136a23bf80a89a30a95e493b83",
+    "base/parso/utils.py": "a18e29f47abf2527396c842c097ea561832752f972bc71568bea352e6d540f67",
+    "base/probe.py": "dacbf8ba1268698dbd58167b2ba702153da77680ad8a78404e897cc93e947d03",
+    "baseline.json": "a86bb20d163c231b3a09f8ac29d559c65c33d65a19f3c551932e4993ebded35d",
+    "case.json": "5b23f4773d8d227025d740f633e79919de2fadf9c7a256a2bf015a4560f2b9bf",
+    "head/parso/__init__.py": "ceeee48b01fa54c90c2cc0d33a055ecf08f8b814bce0cd63dd43ba6bccf6f5d2",
+    "head/parso/_compatibility.py": "8c125b276ee8d309dd8f3fc297b0afef44cdece22499eef59ca00ca995ccae0e",
+    "head/parso/cache.py": "0a0632a6f374b9be2047efd55fd1513146637154fcb796b35f31fbe6bc9fc2e7",
+    "head/parso/file_io.py": "3e5a71e90c045b5253ad85d4c3bdcbea670170c946454e6be01c1a072b81c5c1",
+    "head/parso/grammar.py": "bae8c3e83e98ed1d588de8240f8d7c64234a02a390679f835034e4c9bc576ac1",
+    "head/parso/normalizer.py": "f9c80c198e4d78d47be9c759b7852c9314e283ccf44b2d7bcadd2e257a7b9599",
+    "head/parso/parser.py": "7fc95aab350758d853d1785d8658ae466e23eb5672bf9d7efecba893754435fb",
+    "head/parso/pgen2/__init__.py": "9057d166c49178ce3d57460827f706d3f4cc4dec36b7820c6c6f7928ed8123c1",
+    "head/parso/pgen2/generator.py": "3b881dfb55b10c9878d98145548130341efe3a95769c6b08ad776348831b229f",
+    "head/parso/pgen2/grammar_parser.py": "0e6feffbf9354e01f89226f07684d34c52bbdfea8b53ae560f6046a8e32bdbce",
+    "head/parso/python/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "head/parso/python/diff.py": "1e9018aa0951e702c50e9e3d153e50667b38958973d11dc651d5043553905774",
+    "head/parso/python/errors.py": "6710d65c60401e1f2b898de2b60da952f1686ab17fd2c22072b9063de01e6432",
+    "head/parso/python/grammar27.txt": "6d232b9f3f0f23ebfb9102e2b5dff2f4b2e49fc8fe37800ebfaf7078e5cd944f",
+    "head/parso/python/grammar310.txt": "e85ddf309f48e24cb3f72037c8cb2d3c184fa0c51c0c468ffafbd40ba487d7dc",
+    "head/parso/python/grammar33.txt": "6c09e655520004dfc8bd4e25d62c862c57e7737e0930546da11152baec6730de",
+    "head/parso/python/grammar34.txt": "6b2315dc591b96e724e8be6cc778aba58a42a341ccce29859a4f9e32cc63deb3",
+    "head/parso/python/grammar35.txt": "fd444bebe02730c97625a6ddfd8e7dc8915ddea7f8ef9df70f25c6c7ba27bb81",
+    "head/parso/python/grammar36.txt": "f7a98839b1efe9095a8cdde6ad413e5bcc44da792aaf580a8d68dd39f5b1ba60",
+    "head/parso/python/grammar37.txt": "593d51111df2a7984c5d14ec09b1fb4e1c5fa86889ca077d5efe8caf989e2ebc",
+    "head/parso/python/grammar38.txt": "794994e8c72bcddf8bc978960663bebe60131acc6abf01ffbf1454a9d8dda96e",
+    "head/parso/python/grammar39.txt": "e85ddf309f48e24cb3f72037c8cb2d3c184fa0c51c0c468ffafbd40ba487d7dc",
+    "head/parso/python/issue_list.txt": "4c21eac310f570a4458a42b2a764f993fe1cd3163cc8aea1cf1049b3a75e4287",
+    "head/parso/python/parser.py": "078faf1bbbae2d458a1a5a35382a356971b73d11336384135555a2978ead259f",
+    "head/parso/python/pep8.py": "8a068c59801fb5acdea3195c355ac46030a87c8f289a7f122973ec6c9b04ce11",
+    "head/parso/python/prefix.py": "28d2303a117a8cfe84e10484a55ddd76b8fdd709bd6bb3fc39841bf6a7bfce97",
+    "head/parso/python/token.py": "a6b4591ebe2f54c2b7e49516542f4cf64c9eaaa1162c3c8e2a38302d0378873a",
+    "head/parso/python/tokenize.py": "490e5de9fdd1f794e007ef2cd175050f818f67637f3239046f611187a690bcf5",
+    "head/parso/python/tree.py": "a5c628d1ff00d23b7a9166861483e0ba7f0c169b53a697fe4b111c749b3401a2",
+    "head/parso/tree.py": "884863c430447e0defc1a460968bc49feb8ed2136a23bf80a89a30a95e493b83",
+    "head/parso/utils.py": "a18e29f47abf2527396c842c097ea561832752f972bc71568bea352e6d540f67",
+    "head/probe.py": "dacbf8ba1268698dbd58167b2ba702153da77680ad8a78404e897cc93e947d03",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

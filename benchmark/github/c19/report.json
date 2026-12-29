@@ -1,0 +1,87 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "f3bcc37c3d2dc3199715f825a86b748c3b3805f9",
+    "head": "b0ef2491e7583e3620d4d77e4568fbbc0df123ed"
+  },
+  "hashes": {
+    "base/attr/__init__.py": "7ce608bedd5e192a90adee2e092dec256299d26c00b82f140faa9b6b9392f7f5",
+    "base/attr/_cmp.py": "dcd9f54e3c659546225ff9c9a159c4917a0393484cd4360a8f90c4ec665ee22d",
+    "base/attr/_compat.py": "c7483b88450e9c15490bbdb3c850a06f578aab2c52fbb7f62c69cdc99febf79b",
+    "base/attr/_config.py": "746ab7c51e9f819105e9406dfcbd13f9e507201e22e37911987d0fdbcb09570f",
+    "base/attr/_funcs.py": "231e481134dfcf9174d45fb5d8c17f0921689889f687c6faec4555cf6802b411",
+    "base/attr/_make.py": "a36303438160cc6888d5af0c24cd7e53571ad9cc569d9da48d02ebdf58466f71",
+    "base/attr/_next_gen.py": "050b42525cf08368161d3617050beb118067cc152b0ef3b9eeed0fcba5023e17",
+    "base/attr/_version_info.py": "c3847e1580b734afe43241945899583f87150251fd1d1682fae9b77dc8d89073",
+    "base/attr/converters.py": "1a50de3b33de4c581e0412db8fd1b9ec4cf994093af2e85200b45827f7b17bce",
+    "base/attr/exceptions.py": "1d116ae22c9b9afefe0dc670ca397a3357ae33661e2552bf845c6e6811809e02",
+    "base/attr/filters.py": "64188a58ba774742df099b2aed7d75a67f565fc36c952db05cce23b272ce19cf",
+    "base/attr/setters.py": "e7e75c4fadc640adf938d1334a07d70a46c1ee93e4691faabf5e669b83d54b34",
+    "base/attr/validators.py": "d419d8193b98bd2b9c1842388eef913cd26d795cc6d1995f5a92625a84851d0f",
+    "base/attrs/__init__.py": "47168064dc1888487e7dcbc72d936943f0d62a78bbdccfe3c443c47ed8aad597",
+    "base/attrs/converters.py": "f244258eb5707d24d1bbc20dc0493c488d1e1abce659fb6c4fbaccd04ab2a213",
+    "base/attrs/exceptions.py": "0020829a0d7dfaf0c56833d8f6f165d7df523d709030dfdb10db380c02e3ce6b",
+    "base/attrs/filters.py": "54e50c66e83db8453a754b80d1d1758c89d42b43cbddf2e03f45414b977e0831",
+    "base/attrs/setters.py": "78bd5889d6105774f687dfd2608652651d4501c1c66f54ee093cb41342efd925",
+    "base/attrs/validators.py": "c5ccbac03e53b5391d086d5fe1759ba1c3d23b47da06393921f5497cfe92523d",
+    "base/probe.py": "a75721a2e24763c4d00cb59a822787ba793e5433cbe1b5376ce884b7769240b7",
+    "baseline.json": "a86bb20d163c231b3a09f8ac29d559c65c33d65a19f3c551932e4993ebded35d",
+    "case.json": "19ea2b60d3f13d90b8f5dbc9af0323581f87f2039e7279391ad702187b0c58c8",
+    "head/attr/__init__.py": "7ce608bedd5e192a90adee2e092dec256299d26c00b82f140faa9b6b9392f7f5",
+    "head/attr/_cmp.py": "dcd9f54e3c659546225ff9c9a159c4917a0393484cd4360a8f90c4ec665ee22d",
+    "head/attr/_compat.py": "c7483b88450e9c15490bbdb3c850a06f578aab2c52fbb7f62c69cdc99febf79b",
+    "head/attr/_config.py": "746ab7c51e9f819105e9406dfcbd13f9e507201e22e37911987d0fdbcb09570f",
+    "head/attr/_funcs.py": "231e481134dfcf9174d45fb5d8c17f0921689889f687c6faec4555cf6802b411",
+    "head/attr/_make.py": "2f523d40e00bdfddf701610b07ff69420bf4d1d0bd7d4018e080d580b4e4184f",
+    "head/attr/_next_gen.py": "050b42525cf08368161d3617050beb118067cc152b0ef3b9eeed0fcba5023e17",
+    "head/attr/_version_info.py": "c3847e1580b734afe43241945899583f87150251fd1d1682fae9b77dc8d89073",
+    "head/attr/converters.py": "1a50de3b33de4c581e0412db8fd1b9ec4cf994093af2e85200b45827f7b17bce",
+    "head/attr/exceptions.py": "1d116ae22c9b9afefe0dc670ca397a3357ae33661e2552bf845c6e6811809e02",
+    "head/attr/filters.py": "64188a58ba774742df099b2aed7d75a67f565fc36c952db05cce23b272ce19cf",
+    "head/attr/setters.py": "e7e75c4fadc640adf938d1334a07d70a46c1ee93e4691faabf5e669b83d54b34",
+    "head/attr/validators.py": "d419d8193b98bd2b9c1842388eef913cd26d795cc6d1995f5a92625a84851d0f",
+    "head/attrs/__init__.py": "47168064dc1888487e7dcbc72d936943f0d62a78bbdccfe3c443c47ed8aad597",
+    "head/attrs/converters.py": "f244258eb5707d24d1bbc20dc0493c488d1e1abce659fb6c4fbaccd04ab2a213",
+    "head/attrs/exceptions.py": "0020829a0d7dfaf0c56833d8f6f165d7df523d709030dfdb10db380c02e3ce6b",
+    "head/attrs/filters.py": "54e50c66e83db8453a754b80d1d1758c89d42b43cbddf2e03f45414b977e0831",
+    "head/attrs/setters.py": "78bd5889d6105774f687dfd2608652651d4501c1c66f54ee093cb41342efd925",
+    "head/attrs/validators.py": "c5ccbac03e53b5391d086d5fe1759ba1c3d23b47da06393921f5497cfe92523d",
+    "head/probe.py": "a75721a2e24763c4d00cb59a822787ba793e5433cbe1b5376ce884b7769240b7",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

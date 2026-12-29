@@ -1,0 +1,36 @@
+{
+  "verdict": "regression",
+  "runs": {
+    "base": [
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "False"
+      },
+      {
+        "actual": "True",
+        "control": "False"
+      },
+      {
+        "actual": "True",
+        "control": "False"
+      }
+    ]
+  },
+  "preflight": {
+    "status": "ready"
+  }
+}

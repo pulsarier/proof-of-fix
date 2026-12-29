@@ -1,0 +1,83 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "f803ae834288032a700331977639fc49c62fcd7f",
+    "head": "dcf252b37d7ba5b8ac20bcbb8d2277ae62d9484f"
+  },
+  "hashes": {
+    "base/probe.py": "b91043f48c981f7aa3dad8aa7e3adc94e4eb8a9f964a9776644536afeaa780b7",
+    "base/pyparsing/__init__.py": "03399cc4dc706c4d40bc062abe70819edef1d80154423bf99779707c3f8d5447",
+    "base/pyparsing/actions.py": "a435badd59168794ea47a00a38cc830a86c8d0917e42e05ce39008fa82240fcc",
+    "base/pyparsing/ai/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base/pyparsing/ai/show_best_practices/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base/pyparsing/ai/show_best_practices/__main__.py": "c465da0aa0534d66716dd2cdcf91bdcba70c2b53e99bb6dc8156200f501c2a61",
+    "base/pyparsing/common.py": "9cf338ee2e5dec6daa8d2d79a07e4500d03d04bad6a7c6dc2dbf0a72d95723fb",
+    "base/pyparsing/core.py": "f00c2f7040e812acd6863bdfacc8a70834b631ac4bdd3fa13b2ac085f38ab133",
+    "base/pyparsing/diagram/__init__.py": "340b69d195a8937ec92754d5444bd9683e02ab3bc84094541ce0051e5fdaba80",
+    "base/pyparsing/exceptions.py": "da91ea43e983721cbdf1ec080b6b3c79e5fb220dfb736ec5dfb69a52dc204521",
+    "base/pyparsing/helpers.py": "54aba77a96890388eaaa2e5c4434901b052397b36b38ab930f6ef039df573892",
+    "base/pyparsing/results.py": "695ca78ba744413e0899dadf159815418495a6de1ca932927542c31aa4be8e6e",
+    "base/pyparsing/testing.py": "91cabab0b3f2036de1af00f3074345e57eb5286cf42110e39e139b0badbf98e9",
+    "base/pyparsing/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base/pyparsing/tools/cvt_pyparsing_pep8_names.py": "1fc0281dd62ceeb53c6b4451178ce3bab8c6ff167ca4e2d5061022d3e16054e6",
+    "base/pyparsing/unicode.py": "8e6b33a519dfca10905a5d9187ff78753fe5c5033a7782a249ff62bd8f5bfe6e",
+    "base/pyparsing/util.py": "45c0dcb2af6a73c4c1ab3936bf163752d65bdfb583e3c581c80116a2ad301d37",
+    "base/pyparsing/warnings.py": "c1058d33b29a975d0e4011c7706f5281dc1a05e15b51eddf0c41777dc1c11c21",
+    "baseline.json": "a86bb20d163c231b3a09f8ac29d559c65c33d65a19f3c551932e4993ebded35d",
+    "case.json": "cc3cd2937568ce682bd40edda23b94b6117a4e6f6b5c2e9890b096a6206e967b",
+    "head/probe.py": "b91043f48c981f7aa3dad8aa7e3adc94e4eb8a9f964a9776644536afeaa780b7",
+    "head/pyparsing/__init__.py": "03399cc4dc706c4d40bc062abe70819edef1d80154423bf99779707c3f8d5447",
+    "head/pyparsing/actions.py": "a435badd59168794ea47a00a38cc830a86c8d0917e42e05ce39008fa82240fcc",
+    "head/pyparsing/ai/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "head/pyparsing/ai/show_best_practices/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "head/pyparsing/ai/show_best_practices/__main__.py": "c465da0aa0534d66716dd2cdcf91bdcba70c2b53e99bb6dc8156200f501c2a61",
+    "head/pyparsing/common.py": "9cf338ee2e5dec6daa8d2d79a07e4500d03d04bad6a7c6dc2dbf0a72d95723fb",
+    "head/pyparsing/core.py": "b92fa371f7fb04e8dcd269b7d494dc546897101cb10d5c4fa40a1d7f8d01d14f",
+    "head/pyparsing/diagram/__init__.py": "340b69d195a8937ec92754d5444bd9683e02ab3bc84094541ce0051e5fdaba80",
+    "head/pyparsing/exceptions.py": "da91ea43e983721cbdf1ec080b6b3c79e5fb220dfb736ec5dfb69a52dc204521",
+    "head/pyparsing/helpers.py": "54aba77a96890388eaaa2e5c4434901b052397b36b38ab930f6ef039df573892",
+    "head/pyparsing/results.py": "695ca78ba744413e0899dadf159815418495a6de1ca932927542c31aa4be8e6e",
+    "head/pyparsing/testing.py": "91cabab0b3f2036de1af00f3074345e57eb5286cf42110e39e139b0badbf98e9",
+    "head/pyparsing/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "head/pyparsing/tools/cvt_pyparsing_pep8_names.py": "1fc0281dd62ceeb53c6b4451178ce3bab8c6ff167ca4e2d5061022d3e16054e6",
+    "head/pyparsing/unicode.py": "8e6b33a519dfca10905a5d9187ff78753fe5c5033a7782a249ff62bd8f5bfe6e",
+    "head/pyparsing/util.py": "45c0dcb2af6a73c4c1ab3936bf163752d65bdfb583e3c581c80116a2ad301d37",
+    "head/pyparsing/warnings.py": "c1058d33b29a975d0e4011c7706f5281dc1a05e15b51eddf0c41777dc1c11c21",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

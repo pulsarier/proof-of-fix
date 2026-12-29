@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/pytest-dev/pluggy/issues/733",
+  "revisions": {
+    "base": "f91048bede722a546a0fc7e776231459b90af75b",
+    "head": "a4df832005f9cc7a46546d70c394b756267d84e9"
+  },
+  "symptom": "False",
+  "expected": "True",
+  "control": "True"
+}

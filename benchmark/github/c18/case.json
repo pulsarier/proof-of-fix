@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/yaml/pyyaml/issues/168",
+  "revisions": {
+    "base": "81107e4c9cbd0e066f6f17e00e1bc8946a7a485c",
+    "head": "216acbe91f3981c5503768b59c982e289341cb9e"
+  },
+  "symptom": "'ValueError'",
+  "expected": "True",
+  "control": "True"
+}

@@ -1,0 +1,70 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "f91048bede722a546a0fc7e776231459b90af75b",
+    "head": "a4df832005f9cc7a46546d70c394b756267d84e9"
+  },
+  "hashes": {
+    "base/pluggy/__init__.py": "f94737c0d72ae5af0bb2f2602a231b4e61adfab5567d16e4746141a4badd1465",
+    "base/pluggy/_caller.py": "66f8a8a3b73e98d74bdaf5d1df3427f560f67e9edb3394b202d3967c8cecdf30",
+    "base/pluggy/_callers.py": "9098c0a3beea7e84e3ae823e38f5222730d4f5378e6c6195c97f9a7351d4628d",
+    "base/pluggy/_compat.py": "64a136b0ff61ae478b1662e5b898838f38ebe1ead41bd513f98938d912a0c153",
+    "base/pluggy/_config.py": "1025531b0838e290069ef5fdc34418a00bb5a4170738761afac087451cfc99c4",
+    "base/pluggy/_decorators.py": "17badfeaaa9d302f5bb8659113af76c1efd17c0ced6ea9ce49439b0745a7426f",
+    "base/pluggy/_execution.py": "957ec863dbbca7b05530fb9b163d7a1ee2b1bda942bb2e0236d5cd120c55b9b2",
+    "base/pluggy/_hooks.py": "90514abb063ea1bf612e523966c45e64c45d9616e742bb6850dbffd03b424f43",
+    "base/pluggy/_impl.py": "e96676e675b58d594832dc29c7194b890403bccc6f1b67826f0e256257c0e35d",
+    "base/pluggy/_manager.py": "3611e12bf51d0feec27629d8a4e991c9e97beafac38e0ca26c443b488444939a",
+    "base/pluggy/_result.py": "f2668b485954c9e3f74a995bc4710d9f0390d012ac48a889a266864151aa5d4c",
+    "base/pluggy/_tracing.py": "3c4521c3ee7662b8221437e4e0808b33e2c1246e45caaca93e7a67efefdfe695",
+    "base/pluggy/_warnings.py": "b5dd00bd90697da9ab8820b73aab0bc31321f92cc03237e399ce7c4f9bcfde5c",
+    "base/probe.py": "62b8beabc5a60d23d8a64644eff56651b9e45b41d1b8ec911b9aea48bebb47a7",
+    "baseline.json": "a86bb20d163c231b3a09f8ac29d559c65c33d65a19f3c551932e4993ebded35d",
+    "case.json": "8c2292071d38fec937b92d65c1078b7dc7a53ca370f88c7017150cecfa2d9908",
+    "head/pluggy/__init__.py": "f94737c0d72ae5af0bb2f2602a231b4e61adfab5567d16e4746141a4badd1465",
+    "head/pluggy/_callers.py": "bcc9618b647069ed52a04b318bbaa93e4daef96e1fad746beb122e7fd95b3846",
+    "head/pluggy/_compat.py": "64a136b0ff61ae478b1662e5b898838f38ebe1ead41bd513f98938d912a0c153",
+    "head/pluggy/_hooks.py": "31fceb45935ceddc310746ab144f13fb7d5dd768c392496dc67d805dced53466",
+    "head/pluggy/_manager.py": "8ae997b88280d2dab31a3a78cf5ac9b6d8b332b7ae30b3c65e759ef905b252a2",
+    "head/pluggy/_result.py": "f2668b485954c9e3f74a995bc4710d9f0390d012ac48a889a266864151aa5d4c",
+    "head/pluggy/_tracing.py": "499081bfd619d3c5a3acd0a650379e3d727f4cdf1e6cd266cf398707f7b61683",
+    "head/pluggy/_warnings.py": "b5dd00bd90697da9ab8820b73aab0bc31321f92cc03237e399ce7c4f9bcfde5c",
+    "head/probe.py": "62b8beabc5a60d23d8a64644eff56651b9e45b41d1b8ec911b9aea48bebb47a7",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

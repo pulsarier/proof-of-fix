@@ -1,0 +1,1 @@
+{"verdict": "passes_both", "runs": {"base": [{"actual": "False", "control": "True"}, {"actual": "False", "control": "True"}, {"actual": "False", "control": "True"}], "head": [{"actual": "False", "control": "True"}, {"actual": "False", "control": "True"}, {"actual": "False", "control": "True"}]}}

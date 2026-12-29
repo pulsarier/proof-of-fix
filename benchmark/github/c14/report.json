@@ -1,0 +1,71 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "'LocalProtocolError'",
+        "control": "True"
+      },
+      {
+        "actual": "'LocalProtocolError'",
+        "control": "True"
+      },
+      {
+        "actual": "'LocalProtocolError'",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "0d92213c370cbc97964ad87de48c2262468f6d13",
+    "head": "b53ff2a4f5e02f2e49ecebcee91d9d91386095a2"
+  },
+  "hashes": {
+    "base/h11/__init__.py": "de0629bd0897f3febe7725da03142dfec218444553cf54fecc1e4b7f88632add",
+    "base/h11/_abnf.py": "b4c2aa80e1244c71e9f2c3ddfe0994f50a307bfc975eb8a172deb7457db326c8",
+    "base/h11/_connection.py": "0891e53f7351b696494aac1ec6586f78d7c389e4760ed647f5990b6543ab975f",
+    "base/h11/_events.py": "06359cfdbb56256fcdf824543d1a3af1f285f2fbfa86570cb35f5bf68341ca67",
+    "base/h11/_headers.py": "9b005b9001c046906f6c7c1c92ecdb1550f1df0c7bdf1beaf0ab9c31f1484087",
+    "base/h11/_readers.py": "05c760d59ecfb456d30075c053e2a65559d7c3260f7902339949f98dd6f18777",
+    "base/h11/_receivebuffer.py": "8719682225b96f983f71d6c50333f0fadbfa6292a70c8b0de33d45516968a5c8",
+    "base/h11/_state.py": "ed81b5a49cd36f0c78e94fc722a295889bdfeb69ea18977483d299dd3451e62e",
+    "base/h11/_util.py": "0fa3df9f925cd5321d323ad412983527f29c32f0486c25c703d01a73919379d3",
+    "base/h11/_version.py": "0ffc88f8376a1a3aa2eb2ad78fa38b6ed8f91ae368263139a86ca1dc3b3b7b1f",
+    "base/h11/_writers.py": "4d663584ae187ca2e0dfd82caf368b73cbbfccdffb2d027668ca0b32b48a1255",
+    "base/probe.py": "3e485282adf59088cd02fad9579d96a1c86ac775a06019dff18d966e3997edd9",
+    "baseline.json": "252224153b0deffb797428fdabb778dce53b529ffe73dea5992179c78a5dd3c3",
+    "case.json": "035076db0fbb360387fc3761caf11e5d2aa469f8145050438b13554dc47d9d3c",
+    "head/h11/__init__.py": "de0629bd0897f3febe7725da03142dfec218444553cf54fecc1e4b7f88632add",
+    "head/h11/_abnf.py": "b4c2aa80e1244c71e9f2c3ddfe0994f50a307bfc975eb8a172deb7457db326c8",
+    "head/h11/_connection.py": "0891e53f7351b696494aac1ec6586f78d7c389e4760ed647f5990b6543ab975f",
+    "head/h11/_events.py": "06359cfdbb56256fcdf824543d1a3af1f285f2fbfa86570cb35f5bf68341ca67",
+    "head/h11/_headers.py": "182689c22f91059a9cb7e9664fc50bc7dd7fc422980daaad63346a98ad820bb1",
+    "head/h11/_readers.py": "05c760d59ecfb456d30075c053e2a65559d7c3260f7902339949f98dd6f18777",
+    "head/h11/_receivebuffer.py": "8719682225b96f983f71d6c50333f0fadbfa6292a70c8b0de33d45516968a5c8",
+    "head/h11/_state.py": "ed81b5a49cd36f0c78e94fc722a295889bdfeb69ea18977483d299dd3451e62e",
+    "head/h11/_util.py": "0fa3df9f925cd5321d323ad412983527f29c32f0486c25c703d01a73919379d3",
+    "head/h11/_version.py": "0ffc88f8376a1a3aa2eb2ad78fa38b6ed8f91ae368263139a86ca1dc3b3b7b1f",
+    "head/h11/_writers.py": "4d663584ae187ca2e0dfd82caf368b73cbbfccdffb2d027668ca0b32b48a1255",
+    "head/probe.py": "3e485282adf59088cd02fad9579d96a1c86ac775a06019dff18d966e3997edd9",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

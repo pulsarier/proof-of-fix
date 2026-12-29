@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/davidhalter/parso/issues/128",
+  "revisions": {
+    "base": "4c2c0ad07756b8c09887facb91c9d5c50d7449e6",
+    "head": "e0dc415bbc816d46b894bbc4677c083659cde19c"
+  },
+  "symptom": "False",
+  "expected": "True",
+  "control": "True"
+}

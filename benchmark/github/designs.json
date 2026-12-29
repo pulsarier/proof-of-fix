@@ -1,0 +1,122 @@
+{
+  "c01": {
+    "code": "import parso\n\ndef valid(source):\n    grammar = parso.load_grammar(version='3.8')\n    return not list(grammar.iter_errors(grammar.parse(source)))\n\ndef actual():\n    return valid('x: Tuple[int, ...] = a,*b,c')\n\ndef control():\n    return valid('x: Tuple[int, ...] = (a,*b,c)')",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c02": {
+    "code": "import parso\n\ndef valid(source):\n    grammar = parso.load_grammar(version='3.8')\n    return not list(grammar.iter_errors(grammar.parse(source)))\n\ndef actual():\n    return valid('def outer(param):\\n    def inner():\\n        nonlocal param\\n        param = 10\\n')\n\ndef control():\n    return valid('def outer():\\n    param = 20\\n    def inner():\\n        nonlocal param\\n        param = 10\\n')",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c03": {
+    "code": "import parso\n\ndef valid(source):\n    grammar = parso.load_grammar(version='3.8')\n    return not list(grammar.iter_errors(grammar.parse(source, error_recovery=True)))\n\ndef actual():\n    return valid('from hashlib import (\\n    md5,\\n    sha256,\\n)\\n')\n\ndef control():\n    return valid('from hashlib import (\\n    md5,\\n    sha256\\n)\\n')",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c04": {
+    "code": "import click\n\ndef optional(invoke):\n    group = click.Group('main', invoke_without_command=invoke)\n    ctx = click.Context(group, info_name='app.py')\n    return '[COMMAND]' in group.get_usage(ctx)\n\ndef actual():\n    return optional(True)\n\ndef control():\n    return optional(False)",
+    "symptom": "False",
+    "expected": "True",
+    "control": "False"
+  },
+  "c05": {
+    "code": "import click\nimport inspect\n\ndef bracketed(required):\n    choice = click.Choice(['red', 'blue'])\n    param = click.Argument(['color'], type=choice, required=required)\n    ctx = click.Context(click.Command('paint'))\n    if 'ctx' in inspect.signature(choice.get_metavar).parameters:\n        value = choice.get_metavar(param=param, ctx=ctx)\n    else:\n        value = choice.get_metavar(param)\n    return value.startswith('[') and value.endswith(']')\n\ndef actual():\n    return bracketed(True)\n\ndef control():\n    return bracketed(False)",
+    "symptom": "True",
+    "expected": "False",
+    "control": "True"
+  },
+  "c06": {
+    "code": "from werkzeug.routing import Map, Rule\n\ndef resolves(value):\n    adapter = Map([Rule('/<float:x>', endpoint='foo')]).bind('bar')\n    url = adapter.build('foo', values={'x': value})\n    return adapter.test(url)\n\ndef actual():\n    return resolves(0.00001)\n\ndef control():\n    return resolves(1.0)",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c07": {
+    "code": "from werkzeug.datastructures import MIMEAccept\n\ndef actual():\n    return MIMEAccept([('application/xml', 1.0)]).accept_html\n\ndef control():\n    return MIMEAccept([('text/html', 1.0)]).accept_html",
+    "symptom": "True",
+    "expected": "False",
+    "control": "True"
+  },
+  "c08": {
+    "code": "from pyparsing import ParserElement, QuotedString\n\ndef matches(delimiter, text, expected):\n    original = ParserElement.DEFAULT_WHITE_CHARS\n    try:\n        ParserElement.set_default_whitespace_chars('')\n        parser = QuotedString(delimiter, multiline=True)\n        return parser.search_string(text).as_list() == [[expected]]\n    finally:\n        ParserElement.set_default_whitespace_chars(original)\n\ndef actual():\n    return matches('\\n;', 'lsjdf \\n;Hi \\n m;um!\\n; sldjf', 'Hi \\n m;um!')\n\ndef control():\n    return matches(';', 'lsjdf ;Hi \\n mum!; sldjf', 'Hi \\n mum!')",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c09": {
+    "code": "from pyparsing import QuotedString\n\ndef decode(text):\n    return QuotedString('\"', esc_char='\\\\').parse_string(text)[0]\n\ndef actual():\n    return all(decode(s) == 'A' for s in (r'\"\\101\"', r'\"\\x41\"', r'\"\\u0041\"'))\n\ndef control():\n    return decode(r'\"\\x42\"') == 'B'",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c10": {
+    "code": "import pluggy\n\nspec = pluggy.HookspecMarker('probe')\nimpl = pluggy.HookimplMarker('probe')\n\nclass Specs:\n    @spec\n    def a_hook(self, value):\n        pass\n\n    @spec\n    def b_hook(self, value):\n        pass\n\nclass Good:\n    @impl\n    def a_hook(self, value):\n        return value\n\nclass Bad(Good):\n    @impl\n    def b_hook(self, unexpected):\n        return unexpected\n\ndef manager():\n    pm = pluggy.PluginManager('probe')\n    pm.add_hookspecs(Specs)\n    return pm\n\ndef actual():\n    pm = manager()\n    try:\n        pm.register(Bad(), name='p')\n    except pluggy.PluginValidationError:\n        return pm.get_plugin('p') is None and not pm.hook.a_hook.get_hookimpls()\n    return False\n\ndef control():\n    pm = manager()\n    plugin = Good()\n    pm.register(plugin, name='p')\n    return pm.get_plugin('p') is plugin and pm.hook.a_hook(value=7) == [7]",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c11": {
+    "code": "import pluggy\nfrom types import SimpleNamespace\nfrom unittest.mock import patch\n\ndef loaded_manager():\n    pm = pluggy.PluginManager('probe')\n    plugin = SimpleNamespace()\n    entry = SimpleNamespace(group='probe', name='p', load=lambda: plugin)\n    dist = SimpleNamespace(entry_points=[entry], metadata={'Name': 'demo'}, version='1.0')\n    with patch('pluggy._manager.importlib.metadata.distributions', return_value=[dist]):\n        pm.load_setuptools_entrypoints('probe')\n    return pm, plugin\n\ndef actual():\n    pm, plugin = loaded_manager()\n    pm.unregister(plugin)\n    return len(pm.list_plugin_distinfo())\n\ndef control():\n    pm, plugin = loaded_manager()\n    return len(pm.list_plugin_distinfo())",
+    "symptom": "1",
+    "expected": "0",
+    "control": "1"
+  },
+  "c12": {
+    "code": "from io import BytesIO\nfrom babel.messages.extract import extract_python\n\ndef finds_key(source):\n    records = extract_python(BytesIO(source.encode('utf-8')), ['pgettext'], [], {})\n    for _, _, messages, _ in records:\n        if isinstance(messages, (tuple, list)):\n            if 'key' in messages:\n                return True\n        elif messages == 'key':\n            return True\n    return False\n\ndef actual():\n    return finds_key('pgettext(context, dictionary[\"key\"])')\n\ndef control():\n    return finds_key('pgettext(context, \"key\")')",
+    "symptom": "True",
+    "expected": "False",
+    "control": "True"
+  },
+  "c13": {
+    "code": "from humanize import filesize\n\ndef actual():\n    return filesize.naturalsize(10**24) == '1.0 YB'\n\ndef control():\n    return filesize.naturalsize(10**23) == '100.0 ZB'",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c14": {
+    "code": "import h11\n\ndef accepts(count):\n    headers = [(b'Host', b'example.org')] + [(b'Content-Length', b'42')] * count\n    try:\n        request = h11.Request(method=b'POST', target=b'/', headers=headers)\n    except Exception as exc:\n        return type(exc).__name__\n    return (b'content-length', b'42') in request.headers\n\ndef actual():\n    return accepts(2)\n\ndef control():\n    return accepts(1)",
+    "symptom": "'LocalProtocolError'",
+    "expected": "True",
+    "control": "True"
+  },
+  "c15": {
+    "code": "import markdown\n\ndef actual():\n    return markdown.markdown('**term(test)**suffix') == '<p><strong>term(test)</strong>suffix</p>'\n\ndef control():\n    return markdown.markdown('**term(test)** suffix') == '<p><strong>term(test)</strong> suffix</p>'",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c16": {
+    "code": "import markdown\nimport re\n\ndef retains_e(source):\n    html = markdown.markdown(source)\n    return 'e' in re.sub(r'<[^>]+>', '', html)\n\ndef actual():\n    return retains_e('***l* * **e**')\n\ndef control():\n    return retains_e('*l* * **e**')",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c17": {
+    "code": "from semver import Version\n\ndef parts(stop):\n    version = Version.parse('1.2.3')\n    try:\n        return version[0:stop]\n    except Exception as exc:\n        return type(exc).__name__\n\ndef actual():\n    return parts(4)\n\ndef control():\n    return parts(3)",
+    "symptom": "(1, 2, 3)",
+    "expected": "'IndexError'",
+    "control": "(1, 2, 3)"
+  },
+  "c18": {
+    "code": "import yaml\n\ndef handled(source):\n    try:\n        list(yaml.safe_load_all(source))\n    except yaml.YAMLError:\n        return True\n    except Exception as exc:\n        return type(exc).__name__\n    return True\n\ndef actual():\n    return handled('._\\n')\n\ndef control():\n    return handled('.5\\n')",
+    "symptom": "'ValueError'",
+    "expected": "True",
+    "control": "True"
+  },
+  "c19": {
+    "code": "from attrs import define, field\n\ndef observed(explicit):\n    seen = []\n    def transform(cls, attributes):\n        seen.extend(item.alias for item in attributes)\n        return attributes\n    @define(field_transformer=transform)\n    class C:\n        _value: int = field(default=0, alias='value') if explicit else field(default=0)\n    return seen == ['value']\n\ndef actual():\n    return observed(False)\n\ndef control():\n    return observed(True)",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  },
+  "c20": {
+    "code": "import attr\nimport attrs\n\ndef metadata_exports_resolve(module):\n    names = {'__author__', '__copyright__', '__description__', '__email__', '__license__', '__title__', '__url__'}\n    return all(hasattr(module, name) for name in names.intersection(module.__all__))\n\ndef actual():\n    return metadata_exports_resolve(attrs)\n\ndef control():\n    return metadata_exports_resolve(attr) and hasattr(attr, 's')",
+    "symptom": "False",
+    "expected": "True",
+    "control": "True"
+  }
+}

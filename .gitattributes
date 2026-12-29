@@ -1,0 +1,2 @@
+benchmark/github/** -text
+scripts/replay.py -text

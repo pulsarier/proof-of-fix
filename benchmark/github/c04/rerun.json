@@ -1,0 +1,36 @@
+{
+  "verdict": "confirmed",
+  "runs": {
+    "base": [
+      {
+        "actual": "False",
+        "control": "False"
+      },
+      {
+        "actual": "False",
+        "control": "False"
+      },
+      {
+        "actual": "False",
+        "control": "False"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "False"
+      },
+      {
+        "actual": "True",
+        "control": "False"
+      },
+      {
+        "actual": "True",
+        "control": "False"
+      }
+    ]
+  },
+  "preflight": {
+    "status": "ready"
+  }
+}

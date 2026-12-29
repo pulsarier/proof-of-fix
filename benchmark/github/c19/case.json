@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/python-attrs/attrs/issues/1479",
+  "revisions": {
+    "base": "f3bcc37c3d2dc3199715f825a86b748c3b3805f9",
+    "head": "b0ef2491e7583e3620d4d77e4568fbbc0df123ed"
+  },
+  "symptom": "False",
+  "expected": "True",
+  "control": "True"
+}

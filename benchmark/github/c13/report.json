@@ -1,0 +1,63 @@
+{
+  "verdict": "passes_both",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "976484a655df046aa6849f440a4f0cd44fc4918c",
+    "head": "4a7537012fe28aa70270000d1bdcfd08c820e188"
+  },
+  "hashes": {
+    "base/humanize/__init__.py": "d00d3181a59d96da8c1bc4fa8e15661895f06fecf66eb38dcb645e7e52702349",
+    "base/humanize/_version.py": "1279183b42ce473c82ee767b552e7025dbae63bffdd4b45c82fcd66827d391b0",
+    "base/humanize/filesize.py": "1895d6dad77e0e87089417d1a76a5d40abc0cb6bfc23be5d1ae46c865e50bd20",
+    "base/humanize/i18n.py": "59437bd22945d6f921dbbd54afb37baff1d54d72d9f9763ceb63f80a325ed911",
+    "base/humanize/lists.py": "def0609522ce9aec413e0a46608a7eaf8d8b08aad682469dea4aff5dd4601754",
+    "base/humanize/number.py": "46e444a54d7764cef8e9fb8b07b79adcfb2895c9b679402888db669b21c7ada2",
+    "base/humanize/time.py": "1ea0504758558799dba64777919db0eb1c7810d8bb9302dd8f1979a5d1476016",
+    "base/probe.py": "4e8d1156da5a3465565c108f040348c7462507116abf6c5073c70dd79c2ba210",
+    "baseline.json": "00eee9156620c6a7865e32deebbf4b35b3bdb80aef2e3208f8b2b0183b8ff0f3",
+    "case.json": "f674081c4c35a5afed3b427492f28fb2747b81d6e1180b8af2ed04ed99b404da",
+    "head/humanize/__init__.py": "d00d3181a59d96da8c1bc4fa8e15661895f06fecf66eb38dcb645e7e52702349",
+    "head/humanize/_version.py": "1279183b42ce473c82ee767b552e7025dbae63bffdd4b45c82fcd66827d391b0",
+    "head/humanize/filesize.py": "cb231d8ec30d11a5c30c39da8ee016b9028f07ed8babad3963a0d33b6b9f14af",
+    "head/humanize/i18n.py": "59437bd22945d6f921dbbd54afb37baff1d54d72d9f9763ceb63f80a325ed911",
+    "head/humanize/lists.py": "def0609522ce9aec413e0a46608a7eaf8d8b08aad682469dea4aff5dd4601754",
+    "head/humanize/number.py": "46e444a54d7764cef8e9fb8b07b79adcfb2895c9b679402888db669b21c7ada2",
+    "head/humanize/time.py": "1ea0504758558799dba64777919db0eb1c7810d8bb9302dd8f1979a5d1476016",
+    "head/probe.py": "4e8d1156da5a3465565c108f040348c7462507116abf6c5073c70dd79c2ba210",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

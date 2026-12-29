@@ -1,0 +1,83 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "False",
+        "control": "False"
+      },
+      {
+        "actual": "False",
+        "control": "False"
+      },
+      {
+        "actual": "False",
+        "control": "False"
+      }
+    ],
+    "head": [
+      {
+        "actual": "True",
+        "control": "False"
+      },
+      {
+        "actual": "True",
+        "control": "False"
+      },
+      {
+        "actual": "True",
+        "control": "False"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "8240d25bdbb8c081b745199620b8f2fe03b10579",
+    "head": "665736bc85a19a7a2357c071394b4a545617faa3"
+  },
+  "hashes": {
+    "base/click/__init__.py": "1487767d7092241df27960fe7b6b8e37e9818456b661cf4cbd71a61eef0e5c6d",
+    "base/click/_compat.py": "5cad70a2a0523d16f528d0305b056c48c7c49bc6657c3c010a371e5b34869846",
+    "base/click/_termui_impl.py": "54dc96636ee99b4254ab5d962bffe924d631794a03c9f370604804eafcff7273",
+    "base/click/_textwrap.py": "ed9d0ded59a7fbae933524d4c29e8e5c96dc5174666044fd87d736b9c0fca104",
+    "base/click/_utils.py": "782642b7026db180f941892435627c318ffc001223cbc31cce030cc95637dab4",
+    "base/click/_winconsole.py": "292c5f35b3256116ba18e26e08b82c8363dbddd56480934fa8b24f69ef8f6b5d",
+    "base/click/core.py": "7b5d562499e7ae88d9221f1dc1c96cb285dbc597cfa987cc5baaddafc4c2ca9b",
+    "base/click/decorators.py": "c6047cbd90029615959338ad3f6da4ea311315184aada961f35cef03af42b1dd",
+    "base/click/exceptions.py": "1ef498df81b86ae8ff6d8451f3e4fc094f09c2aff5f8e72c454e1ecdfa337849",
+    "base/click/formatting.py": "f125b628692f8dfcfd43535b7a88cc1ee64137471f9d0243b389aa0cfea85e6b",
+    "base/click/globals.py": "80cf8d87a0383341c1fd2824685e4ce2770618c0c773f7e51d7bbdfe88781845",
+    "base/click/parser.py": "a09f9f53fde6bf1ba022e36d1da0804d9e7a9601261d18208c9892a84818ae30",
+    "base/click/shell_completion.py": "423d3a1dd326dab8342c992518a0d545b9e70a811abc1dc72b7c3439f2116ca3",
+    "base/click/termui.py": "85f959fed2bb3f8594bff79ffd155544bee7d2744f8530f4c0dd2990713b843a",
+    "base/click/testing.py": "4b6359cacec1d2176706cdb65290c190a43b4b96b385e3cef623a4aaa8c60943",
+    "base/click/types.py": "522544c74ca842dad63b6c07db6360304e0b7c3c4c3508bc8f5aad26ea58229c",
+    "base/click/utils.py": "62c4cdac28447f00d7977f424c2ff25a743e655919c588c51124427c4802958e",
+    "base/probe.py": "7a5fc4143fd7e969601ee9ffece4ebbb608b33475f34e1c8f451cd994f462d3c",
+    "baseline.json": "82aa4b2c5b2338c2ad207f8e91dbb4aa8e79788d0b966bf00ded968e1e66996d",
+    "case.json": "0a6c6f82043ab9f3b64b2f632fa3eeb34d614b6cfb16c958924b8899594b3341",
+    "head/click/__init__.py": "1487767d7092241df27960fe7b6b8e37e9818456b661cf4cbd71a61eef0e5c6d",
+    "head/click/_compat.py": "5cad70a2a0523d16f528d0305b056c48c7c49bc6657c3c010a371e5b34869846",
+    "head/click/_termui_impl.py": "54dc96636ee99b4254ab5d962bffe924d631794a03c9f370604804eafcff7273",
+    "head/click/_textwrap.py": "ed9d0ded59a7fbae933524d4c29e8e5c96dc5174666044fd87d736b9c0fca104",
+    "head/click/_utils.py": "782642b7026db180f941892435627c318ffc001223cbc31cce030cc95637dab4",
+    "head/click/_winconsole.py": "292c5f35b3256116ba18e26e08b82c8363dbddd56480934fa8b24f69ef8f6b5d",
+    "head/click/core.py": "81653c46a26ba46cc5a4409534358c16a78dc57907527d07be41a1e98c5ce14d",
+    "head/click/decorators.py": "c6047cbd90029615959338ad3f6da4ea311315184aada961f35cef03af42b1dd",
+    "head/click/exceptions.py": "1ef498df81b86ae8ff6d8451f3e4fc094f09c2aff5f8e72c454e1ecdfa337849",
+    "head/click/formatting.py": "f125b628692f8dfcfd43535b7a88cc1ee64137471f9d0243b389aa0cfea85e6b",
+    "head/click/globals.py": "80cf8d87a0383341c1fd2824685e4ce2770618c0c773f7e51d7bbdfe88781845",
+    "head/click/parser.py": "a09f9f53fde6bf1ba022e36d1da0804d9e7a9601261d18208c9892a84818ae30",
+    "head/click/shell_completion.py": "423d3a1dd326dab8342c992518a0d545b9e70a811abc1dc72b7c3439f2116ca3",
+    "head/click/termui.py": "85f959fed2bb3f8594bff79ffd155544bee7d2744f8530f4c0dd2990713b843a",
+    "head/click/testing.py": "4b6359cacec1d2176706cdb65290c190a43b4b96b385e3cef623a4aaa8c60943",
+    "head/click/types.py": "522544c74ca842dad63b6c07db6360304e0b7c3c4c3508bc8f5aad26ea58229c",
+    "head/click/utils.py": "62c4cdac28447f00d7977f424c2ff25a743e655919c588c51124427c4802958e",
+    "head/probe.py": "7a5fc4143fd7e969601ee9ffece4ebbb608b33475f34e1c8f451cd994f462d3c",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/pallets/werkzeug/issues/3290",
+  "revisions": {
+    "base": "cdc9e2d2fff5f576580d7c73ad5280778ec5d55b",
+    "head": "021b8a52e8899ec41aa4085df66f3923e1b35b97"
+  },
+  "symptom": "True",
+  "expected": "False",
+  "control": "True"
+}

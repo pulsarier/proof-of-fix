@@ -1,0 +1,10 @@
+{
+  "issue": "https://github.com/python-babel/babel/issues/1335",
+  "revisions": {
+    "base": "0d2b26317c5a50d614bc059be9766b7c7aa35b27",
+    "head": "066fe0b0fc869a61a60fec538e9629e3f4db10d1"
+  },
+  "symptom": "True",
+  "expected": "False",
+  "control": "True"
+}

@@ -1,0 +1,64 @@
+{
+  "verdict": "inconclusive",
+  "preflight": {
+    "status": "blocked",
+    "reason": "base control mismatch",
+    "anticipated": "1",
+    "observed": "AttributeError"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "AttributeError",
+        "control": "AttributeError"
+      },
+      {
+        "actual": "AttributeError",
+        "control": "AttributeError"
+      },
+      {
+        "actual": "AttributeError",
+        "control": "AttributeError"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "78e3f45d6c18a6efe6c46a2a79b63073f45a44bd",
+    "head": "50585e07949e7d48f89a21e8e200fdcb2cfe8617"
+  },
+  "hashes": {
+    "base/pluggy/__init__.py": "f94737c0d72ae5af0bb2f2602a231b4e61adfab5567d16e4746141a4badd1465",
+    "base/pluggy/_caller.py": "66f8a8a3b73e98d74bdaf5d1df3427f560f67e9edb3394b202d3967c8cecdf30",
+    "base/pluggy/_callers.py": "9098c0a3beea7e84e3ae823e38f5222730d4f5378e6c6195c97f9a7351d4628d",
+    "base/pluggy/_compat.py": "608f8682e4f185674b9b89b4eb2ee8779025ac93b6830c141700ff256ce208f2",
+    "base/pluggy/_config.py": "1025531b0838e290069ef5fdc34418a00bb5a4170738761afac087451cfc99c4",
+    "base/pluggy/_decorators.py": "17badfeaaa9d302f5bb8659113af76c1efd17c0ced6ea9ce49439b0745a7426f",
+    "base/pluggy/_execution.py": "44eeb36a49fdc6e73ce06e77c4f295d712a7532225fb49b86a04459a9047854d",
+    "base/pluggy/_hooks.py": "90514abb063ea1bf612e523966c45e64c45d9616e742bb6850dbffd03b424f43",
+    "base/pluggy/_impl.py": "7f394ac6e01e6e11245eec9f560fb286f83365c404c38150002e9f31c1a17b03",
+    "base/pluggy/_manager.py": "95b8787e4ca8882afea9b97e1ef670febbd3eb411a94fc85ba43ad76a0272c1d",
+    "base/pluggy/_result.py": "f2668b485954c9e3f74a995bc4710d9f0390d012ac48a889a266864151aa5d4c",
+    "base/pluggy/_tracing.py": "e9d26c29eef8f1270bbcc9b88dc08ef6a0ffffc27e5b2d5d3d517e3a8ade578a",
+    "base/pluggy/_warnings.py": "b5dd00bd90697da9ab8820b73aab0bc31321f92cc03237e399ce7c4f9bcfde5c",
+    "base/probe.py": "41cf8aeab4f04d3c591f252b021fe19432d7045542e083efe5a6f946a4dcd121",
+    "baseline.json": "35dd8ba6f1ddf7e382d0684c14ed448d74eb15de101f2483c197bb8a72236f14",
+    "case.json": "2116b7e8f4477c6e7967eb8bb529ec96cbc2e6323455c51cde958b58a6f5b0e8",
+    "head/pluggy/__init__.py": "f94737c0d72ae5af0bb2f2602a231b4e61adfab5567d16e4746141a4badd1465",
+    "head/pluggy/_caller.py": "66f8a8a3b73e98d74bdaf5d1df3427f560f67e9edb3394b202d3967c8cecdf30",
+    "head/pluggy/_callers.py": "9098c0a3beea7e84e3ae823e38f5222730d4f5378e6c6195c97f9a7351d4628d",
+    "head/pluggy/_compat.py": "608f8682e4f185674b9b89b4eb2ee8779025ac93b6830c141700ff256ce208f2",
+    "head/pluggy/_config.py": "1025531b0838e290069ef5fdc34418a00bb5a4170738761afac087451cfc99c4",
+    "head/pluggy/_decorators.py": "17badfeaaa9d302f5bb8659113af76c1efd17c0ced6ea9ce49439b0745a7426f",
+    "head/pluggy/_execution.py": "44eeb36a49fdc6e73ce06e77c4f295d712a7532225fb49b86a04459a9047854d",
+    "head/pluggy/_hooks.py": "90514abb063ea1bf612e523966c45e64c45d9616e742bb6850dbffd03b424f43",
+    "head/pluggy/_impl.py": "7f394ac6e01e6e11245eec9f560fb286f83365c404c38150002e9f31c1a17b03",
+    "head/pluggy/_manager.py": "2f67d7c67b28cd4e6df138353578722421ab014d467f622407db3ac6a66320e0",
+    "head/pluggy/_result.py": "f2668b485954c9e3f74a995bc4710d9f0390d012ac48a889a266864151aa5d4c",
+    "head/pluggy/_tracing.py": "e9d26c29eef8f1270bbcc9b88dc08ef6a0ffffc27e5b2d5d3d517e3a8ade578a",
+    "head/pluggy/_warnings.py": "b5dd00bd90697da9ab8820b73aab0bc31321f92cc03237e399ce7c4f9bcfde5c",
+    "head/probe.py": "41cf8aeab4f04d3c591f252b021fe19432d7045542e083efe5a6f946a4dcd121",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}

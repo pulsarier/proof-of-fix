@@ -1,0 +1,103 @@
+{
+  "verdict": "confirmed",
+  "preflight": {
+    "status": "ready"
+  },
+  "runs": {
+    "base": [
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      },
+      {
+        "actual": "True",
+        "control": "True"
+      }
+    ],
+    "head": [
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      },
+      {
+        "actual": "False",
+        "control": "True"
+      }
+    ]
+  },
+  "python": "3.12.10",
+  "platform": "win32",
+  "revisions": {
+    "base": "0d2b26317c5a50d614bc059be9766b7c7aa35b27",
+    "head": "066fe0b0fc869a61a60fec538e9629e3f4db10d1"
+  },
+  "hashes": {
+    "base/babel/__init__.py": "880b5a7a00a09e492a777b7899338def4d033f0e98bce7959fecdd58aac68443",
+    "base/babel/core.py": "c7d8b6e99e5286dc51a0d0affe8bf75aae008d720def8c2e88aa1665236d6c7e",
+    "base/babel/dates.py": "63407534bb962f8168e1ead3bf0521c31a3812aaa573acfe3b58b3521f868582",
+    "base/babel/languages.py": "a5a791b80b506d731330ad6765b4f937b436c4300602a08dfd217d84927d59a2",
+    "base/babel/lists.py": "006b6feee015ea5cf86ece05f4e059d7370c72d36c0bfc3cfc2949253ec3e0b0",
+    "base/babel/localedata.py": "debc96745d7e2f17114f2bcb4bd5ab00c09d3b91e25544c365e66e8be0fd44d2",
+    "base/babel/localtime/__init__.py": "12ec5924dbec7011fa80ce97285de904b59a7914cadc674d075d96c46de385a0",
+    "base/babel/localtime/_fallback.py": "f61d42170557de56a2036a1a660032c11a84af48212383ee4c204a90581b6a62",
+    "base/babel/localtime/_helpers.py": "6662dcf26e3a5bedc6b6cb2d2c176bc3a054dd9852a1bf2f28793181c646f6ec",
+    "base/babel/localtime/_unix.py": "db65e475d93df148833f52e40c38efc532fd27fe545c81720dbc63fe00fe82ff",
+    "base/babel/localtime/_win32.py": "7232269697a3045c7378ff81a9337638e7af6e8074ea4640953fc632a40fa807",
+    "base/babel/messages/__init__.py": "2a6fa477b0051d3db7d468c5d7a4e51dd9569fbb37cd0875c40f526caaf19164",
+    "base/babel/messages/_compat.py": "0cdc8234cc07e6f5e097fa6aedc518cf755c442da020fa9e40b3b99cde677961",
+    "base/babel/messages/catalog.py": "74760e41d493b683d0cf54ba9db4fa323c5f1620a8709685f0c03b61b7a8ff09",
+    "base/babel/messages/checkers.py": "a0cb56bc3d822e51c7f071b98cb536b9080619b10ef35ca4c1c5e3b87713b7b8",
+    "base/babel/messages/extract.py": "efd183ec222c1cd1e315a14d06b746ca44452f84637761ea8c7cbe8791aa9ee7",
+    "base/babel/messages/frontend.py": "14306c18fdf2b903b07a326bca3fa3c8ee7986e4aae580696628337fc78249b3",
+    "base/babel/messages/jslexer.py": "7261808d89babd5af961c820da1574953fe306a06bba6c033b8f521ee9e13583",
+    "base/babel/messages/mofile.py": "11e0c5d0623a75db8aabbdaf088461bd77452c4d1711d0eea7b8834bbd66ae26",
+    "base/babel/messages/plurals.py": "3c6541ab31ab67b9dae141b8e12d1122b6d3f728e60e9df4ce1b2bd0087a0755",
+    "base/babel/messages/pofile.py": "6816007da32725d0a1830463b342bd2c67dfb5e5c0002a0d2fcb289f64e65c23",
+    "base/babel/messages/setuptools_frontend.py": "9b597d347b9ac23d694a7719782f3671425f770c626ff0bb25251bff61216d43",
+    "base/babel/numbers.py": "337e7466b9a6e08d67f873a9b224e0e6426a31aa9dbd56c00eb90542ac6d7522",
+    "base/babel/plural.py": "4d862c84c33d756a4adfce9f85e49740f8caea77b79c85451bb96729da25efa4",
+    "base/babel/support.py": "a18abd9e611bbeaa52c132ceebd84e6754c66f9d6892b128c8537a33c36495f3",
+    "base/babel/units.py": "4420cbf50ace4e948f5002519d1f1031d417ac57ab57df8eb0e16e23e319beb1",
+    "base/babel/util.py": "f99721f8a2da0198290b88c6195f2dc0a1fc47ca42c1def7d68cc4914508d6a8",
+    "base/probe.py": "6baca78c84dfc48682bb241d2791d2e7bb4adc202ed8ca0b2adf30e3e8a0fb32",
+    "baseline.json": "00eee9156620c6a7865e32deebbf4b35b3bdb80aef2e3208f8b2b0183b8ff0f3",
+    "case.json": "ffdcfc709a906845c069d3ec05940775942f71ff71fb61f762fe5069e045b9c2",
+    "head/babel/__init__.py": "880b5a7a00a09e492a777b7899338def4d033f0e98bce7959fecdd58aac68443",
+    "head/babel/core.py": "c7d8b6e99e5286dc51a0d0affe8bf75aae008d720def8c2e88aa1665236d6c7e",
+    "head/babel/dates.py": "63407534bb962f8168e1ead3bf0521c31a3812aaa573acfe3b58b3521f868582",
+    "head/babel/languages.py": "a5a791b80b506d731330ad6765b4f937b436c4300602a08dfd217d84927d59a2",
+    "head/babel/lists.py": "006b6feee015ea5cf86ece05f4e059d7370c72d36c0bfc3cfc2949253ec3e0b0",
+    "head/babel/localedata.py": "debc96745d7e2f17114f2bcb4bd5ab00c09d3b91e25544c365e66e8be0fd44d2",
+    "head/babel/localtime/__init__.py": "12ec5924dbec7011fa80ce97285de904b59a7914cadc674d075d96c46de385a0",
+    "head/babel/localtime/_fallback.py": "f61d42170557de56a2036a1a660032c11a84af48212383ee4c204a90581b6a62",
+    "head/babel/localtime/_helpers.py": "6662dcf26e3a5bedc6b6cb2d2c176bc3a054dd9852a1bf2f28793181c646f6ec",
+    "head/babel/localtime/_unix.py": "db65e475d93df148833f52e40c38efc532fd27fe545c81720dbc63fe00fe82ff",
+    "head/babel/localtime/_win32.py": "7232269697a3045c7378ff81a9337638e7af6e8074ea4640953fc632a40fa807",
+    "head/babel/messages/__init__.py": "2a6fa477b0051d3db7d468c5d7a4e51dd9569fbb37cd0875c40f526caaf19164",
+    "head/babel/messages/_compat.py": "0cdc8234cc07e6f5e097fa6aedc518cf755c442da020fa9e40b3b99cde677961",
+    "head/babel/messages/catalog.py": "74760e41d493b683d0cf54ba9db4fa323c5f1620a8709685f0c03b61b7a8ff09",
+    "head/babel/messages/checkers.py": "a0cb56bc3d822e51c7f071b98cb536b9080619b10ef35ca4c1c5e3b87713b7b8",
+    "head/babel/messages/extract.py": "3765557a7217b421f68b258dc2a40b9f5c38d4dd57427d0996c81bf29a4ca272",
+    "head/babel/messages/frontend.py": "14306c18fdf2b903b07a326bca3fa3c8ee7986e4aae580696628337fc78249b3",
+    "head/babel/messages/jslexer.py": "7261808d89babd5af961c820da1574953fe306a06bba6c033b8f521ee9e13583",
+    "head/babel/messages/mofile.py": "11e0c5d0623a75db8aabbdaf088461bd77452c4d1711d0eea7b8834bbd66ae26",
+    "head/babel/messages/plurals.py": "3c6541ab31ab67b9dae141b8e12d1122b6d3f728e60e9df4ce1b2bd0087a0755",
+    "head/babel/messages/pofile.py": "6816007da32725d0a1830463b342bd2c67dfb5e5c0002a0d2fcb289f64e65c23",
+    "head/babel/messages/setuptools_frontend.py": "9b597d347b9ac23d694a7719782f3671425f770c626ff0bb25251bff61216d43",
+    "head/babel/numbers.py": "337e7466b9a6e08d67f873a9b224e0e6426a31aa9dbd56c00eb90542ac6d7522",
+    "head/babel/plural.py": "4d862c84c33d756a4adfce9f85e49740f8caea77b79c85451bb96729da25efa4",
+    "head/babel/support.py": "a18abd9e611bbeaa52c132ceebd84e6754c66f9d6892b128c8537a33c36495f3",
+    "head/babel/units.py": "4420cbf50ace4e948f5002519d1f1031d417ac57ab57df8eb0e16e23e319beb1",
+    "head/babel/util.py": "f99721f8a2da0198290b88c6195f2dc0a1fc47ca42c1def7d68cc4914508d6a8",
+    "head/probe.py": "6baca78c84dfc48682bb241d2791d2e7bb4adc202ed8ca0b2adf30e3e8a0fb32",
+    "replay.py": "c4fc3c9c31e73ab1952da3cddcbe6a8da3d355ce740aff04e85e4ee0b6ad36b9"
+  }
+}
